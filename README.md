@@ -60,8 +60,8 @@ Escolha do modelo criativo: neste projeto, só pela assinatura (Claude Code ou C
 3. 🤖 **Exemplos 2 e 3**: o pedido mestre rodado no Codex da assinatura (`echo "<pedido preenchido>" | codex exec --skip-git-repo-check -`) para uma oficina e uma livraria inventadas. Feito.
 4. 🧠 **Guia PT**: `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, banners e fotos pelo Codex `image_gen` (`gerar-banner.sh`), conferência com `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel`. Feito.
 5. 🤖 **Revisor independente**: `claude -p` com o modelo de `~/.claude/runbooks/revisor-independente.md`; nota em `revisor-nota.py`. Feito.
-6. 🤖 **EN e ES**: `novo-guia.py ideia-compartilhavel --idiomas` (tradutor central `inema-traduz`) e banners por idioma (`gerar-banner.sh --lang en|es`). Feito.
-7. ⚙️ **Publicação**: `git push` na `main`; o GitHub Pages publica sozinho pelo workflow. Pendente.
+6. 🤖 **EN e ES**: `novo-guia.py ideia-compartilhavel --idiomas` (tradutor central `inema-traduz`) e banners por idioma (`gerar-banner.sh --lang en|es`). Feito; conferências EN e ES aprovadas.
+7. ⚙️ **Publicação**: `git push` na `main`; o GitHub Pages publica sozinho pelo workflow. Feito (15/12/2026).
 8. 🤖 **Vídeos de demonstração**: um por exemplo, pelo `/explicavideo` no inemaccbot; entram na seção de vídeo do guia (3 idiomas) e aqui no README. Pendente.
 9. 🧠 **Portal e redes**: card no inema.club (`atualiza-portal`), Telegram INEMA.VIBE e Instagram/TikTok, depois dos vídeos. Pendente.
 

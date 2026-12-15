@@ -61,7 +61,7 @@ En este proyecto, el modelo creativo se usa exclusivamente mediante suscripción
 4. 🧠 **Guía en portugués**: `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, banners y fotos con `image_gen` de Codex (`gerar-banner.sh`) y verificación con `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel`. Hecho.
 5. 🤖 **Revisión independiente**: `claude -p` con el modelo indicado en `~/.claude/runbooks/revisor-independente.md`. La evaluación se registra en `revisor-nota.py`. Hecho.
 6. 🤖 **Inglés y español**: `novo-guia.py ideia-compartilhavel --idiomas` (traductor central `inema-traduz`) y banners por idioma (`gerar-banner.sh --lang en|es`). Hecho.
-7. ⚙️ **Publicación**: `git push` a `main`. GitHub Pages publica automáticamente mediante el flujo de trabajo. Pendiente.
+7. ⚙️ **Publicación**: `git push` a `main`. GitHub Pages publica automáticamente mediante el flujo de trabajo. Hecho (15/12/2026).
 8. 🤖 **Vídeos de demostración**: uno por ejemplo, con `/explicavideo` en inemaccbot. Se añadirán a la sección de vídeos de la guía (en los 3 idiomas) y a este README. Pendiente.
 9. 🧠 **Portal y redes**: ficha en inema.club (`atualiza-portal`) y publicación en Telegram INEMA.VIBE e Instagram/TikTok, después de los vídeos. Pendiente.
 

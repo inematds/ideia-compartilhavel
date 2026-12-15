@@ -61,7 +61,7 @@ This project uses creative models exclusively through a Claude Code or Codex sub
 4. 🧠 **Portuguese guide.** Built the guide with `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, generated banners and photos using Codex `image_gen` (`gerar-banner.sh`), and ran `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel` to verify it. Done.
 5. 🤖 **Independent review.** Ran `claude -p` with the template in `~/.claude/runbooks/revisor-independente.md` and recorded the score with `revisor-nota.py`. Done.
 6. 🤖 **English and Spanish.** Translated the guide with `novo-guia.py ideia-compartilhavel --idiomas` (using the central translator `inema-traduz`) and generated banners for each language (`gerar-banner.sh --lang en|es`). Done.
-7. ⚙️ **Publishing.** Push to `main`. GitHub Pages publishes automatically through the workflow. Pending.
+7. ⚙️ **Publishing.** Push to `main`. GitHub Pages publishes automatically through the workflow. Done (2026-12-15).
 8. 🤖 **Demo videos.** Create one video per example with `/explicavideo` in inemaccbot, then add the videos to the guide’s video section in all three languages and to this README. Pending.
 9. 🧠 **Portal and social media.** Add a card to inema.club (`atualiza-portal`) and post to INEMA.VIBE on Telegram and to Instagram and TikTok once the videos are ready. Pending.
 
