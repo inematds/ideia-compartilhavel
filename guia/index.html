@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideia compartilhável — a entrega que o seu cliente quer filmar</title>
+<meta name="description" content="Seu produto é bom, mas ninguém filma a entrega. Descreva o seu negócio para uma IA criativa e saia com um truque de entrega que o cliente quer gravar e mostrar.">
+<meta property="og:title" content="Ideia compartilhável: a entrega que o seu cliente quer filmar">
+<meta property="og:description" content="Uma IA criativa transforma o seu produto numa cena que dá vontade de mostrar. Grátis no inema.club.">
+<meta property="og:image" content="https://inematds.github.io/ideia-compartilhavel/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/ideia-compartilhavel/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/ideia-compartilhavel/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/ideia-compartilhavel/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.scan .palco{position:relative;height:190px;border-radius:12px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.cena-torta .prato{position:absolute;left:50%;bottom:22px;width:180px;height:14px;margin-left:-90px;border-radius:50%;background:#cbd5e1}
+.cena-torta .boneca{position:absolute;left:50%;bottom:70px;width:22px;height:46px;margin-left:-11px;border-radius:11px 11px 4px 4px;background:#f9a8d4;box-shadow:0 -16px 0 -4px #fde68a}
+.cena-torta .saia{position:absolute;left:50%;bottom:30px;width:150px;height:62px;margin-left:-75px;border-radius:70px 70px 12px 12px;background:linear-gradient(#fff7ed,#fbcfe8);transform:scaleY(.15);transform-origin:bottom}
+.cena-torta .saia.on{transform:scaleY(1);transition:transform .7s ease-out,opacity .3s}
+.cena-torta .tampa{position:absolute;left:50%;bottom:30px;width:156px;height:120px;margin-left:-78px;border-radius:80px 80px 10px 10px;background:rgba(186,230,253,.28);border:2px solid rgba(186,230,253,.8);opacity:1!important;transition:transform .7s ease-in-out}
+.cena-torta .tampa.on{transform:translateY(-150px)}
+.cena-torta .flash{position:absolute;right:10px;top:10px;font:700 .75rem Sora,sans-serif;background:#ef4444;color:#fff;border-radius:999px;padding:.25em .7em}
+.scan .linha{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;font-size:.74rem;line-height:1.3}
+.scan .linha li{border-top:3px solid var(--fill);padding-top:5px;color:var(--txt)}
+.scan .linha b{display:block;font-family:Sora,sans-serif}
+.cena-ficha .ficha{background:#fffbeb;color:#1a1a22;border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.cena-ficha .f-cab{margin:0;font:800 .82rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px dashed #1a1a22;padding-bottom:6px}
+.cena-ficha .f-l{margin:8px 0;font-size:.82rem}
+.cena-ficha .f-aba-area{position:relative;min-height:74px;perspective:500px}
+.cena-ficha .f-rev{margin:0;padding:12px;font:800 1rem/1.25 Sora,sans-serif;text-transform:uppercase;text-align:center;color:#991b1b}
+.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}
+.cena-ficha .f-aba.on{transform:rotateX(-170deg)}
+.cena-ficha .balao{margin:12px 0 0;display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 2px;padding:8px 12px;font-weight:600}
+.scan .custo-l{margin:10px 0 0;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+.cena-livro .mesa{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:stretch}
+.cena-livro .livro{border-radius:4px 10px 10px 4px;background:linear-gradient(90deg,#1e3a8a 0 14%,#2563eb 14%);min-height:150px;position:relative}
+.cena-livro .livro span{position:absolute;left:22px;right:10px;top:20px;height:6px;border-radius:3px;background:#FACC15;box-shadow:0 14px 0 #93c5fd}
+.cena-livro .marcador{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;min-height:150px}
+.cena-livro .m-fora{margin:0;font:800 1rem/1.3 Sora,sans-serif;transition:opacity .4s}
+.cena-livro .m-fora small{display:block;margin-top:6px;font:400 .82rem Inter,sans-serif;color:var(--mut)}
+.cena-livro .m-dentro{position:absolute;inset:12px;margin:0;display:grid;place-items:center;text-align:center;font:italic 700 1.05rem/1.35 Sora,sans-serif;color:var(--amb-t);background:var(--card);opacity:0!important;transition:opacity .5s}
+.cena-livro .m-dentro.on{opacity:1!important}
+.cena-livro .envia{margin:12px 0 0;font:700 .85rem Sora,sans-serif;color:#22c55e}
+@media (prefers-reduced-motion:reduce){.cena-torta .tampa,.cena-torta .saia,.cena-ficha .f-aba,.cena-livro .m-dentro{transition:none}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">📱 Ideia compartilhável</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">3 exemplos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a></nav>
+  <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Ideia compartilhável</span> <span class="esp">O método para o cliente filmar a sua entrega</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Seu produto é bom.</span> <span class="l">Ninguém filma a entrega.</span> <span class="l"><em>A IA cria essa cena.</em></span></span>
+</h1>
+<p class="lead">Cliente satisfeito volta, mas quase nunca grava o que comprou, e o vídeo de um cliente pode levar o seu negócio a gente nova sem anúncio. Você descreve o seu produto para uma IA criativa e recebe três truques de entrega, cada um com a cena de 10 segundos, o custo e um teste com 10 clientes.</p>
+</div>
+<figure class="f2"><img alt="Banner Ideia compartilhável: o cliente filma a sua entrega" height="788" src="assets/banner.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar o pedido e começar</a>
+<a class="btn ghost" href="#jeitos">Ver os 3 exemplos</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. Funciona na IA de conversa que você já usa, como o Claude ou o ChatGPT.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sem programar: você copia um pedido e preenche 5 linhas sobre o seu negócio.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 exemplos prontos: confeitaria, oficina mecânica e livraria.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Mão de cliente segurando o celular e filmando a abertura de uma caixa no balcão de uma loja" height="733" src="assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+
+
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">Em uma frase</p>
+<p class="frase"><strong>Você quer que o cliente pegue o celular e mostre o seu produto para os amigos.</strong> Este método gratuito traz três coisas:</p>
+<ul class="tres-j">
+<li><b>os 5 elementos</b> de uma entrega que vira cena: produto intacto, truque, cena curta, motivo para gravar, alcance sem anúncio;</li>
+<li><b>o pedido mestre</b>, que você cola numa IA criativa para ela propor três truques para o seu negócio;</li>
+<li><b>o teste de uma semana</b> com 10 clientes, que conta quantos postaram o vídeo sozinhos.</li>
+</ul>
+<p class="mut">Não há promessa de viralizar. O método aumenta a chance de alguém gravar; o teste mostra se aconteceu no seu negócio.</p>
+<h2 style="margin-top:44px">O que é uma "IA criativa"</h2>
+<p class="sub">É uma IA de conversa por texto (o nome técnico é LLM), como o Claude ou o ChatGPT, usada para ter ideias. Você usa pelo site ou pelo aplicativo, na assinatura mensal que já paga ou no plano gratuito (este não foi testado com o pedido). Não precisa configurar nada: é só colar o pedido.</p>
+
+<p class="analogia"><b>Como no dia a dia:</b> é como chamar um publicitário para um café. Você conta o que vende e para quem; ele devolve três ideias. Quem escolhe qual testar, e quanto gastar, é você.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quem</p>
+<h2>É para você se…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Dona de confeitaria entregando uma caixa de torta no balcão" class="quem-img" height="507" loading="lazy" src="assets/quem-comida.jpg" width="760"/>
+<h3>Você vende comida ou doce</h3>
+<p>Confeitaria, café, lanchonete. O produto é bom, o cliente elogia, mas a entrega é igual à de todo mundo: caixa, sacola e tchau.</p>
+<p class="usa"><b>Usa:</b> o pedido e o exemplo da torta</p></article>
+<article class="pub"><img alt="Mecânico entregando a chave do carro a um cliente no balcão da oficina" class="quem-img" height="507" loading="lazy" src="assets/quem-servico.jpg" width="760"/>
+<h3>Você presta um serviço</h3>
+<p>Oficina, salão, pet shop, conserto. O momento de devolver o carro, o cabelo ou o bicho é burocrático: pagar, pegar e ir embora.</p>
+<p class="usa"><b>Usa:</b> o pedido e o exemplo da oficina</p></article>
+<article class="pub"><img alt="Dona de livraria embrulhando um livro no caixa" class="quem-img" height="507" loading="lazy" src="assets/quem-loja.jpg" width="760"/>
+<h3>Você tem uma loja pequena</h3>
+<p>Livraria, loja de presentes, papelaria. Você não tem verba de anúncio e quer que o cliente fale de você sem precisar pedir.</p>
+<p class="usa"><b>Usa:</b> o pedido e o exemplo da livraria</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner com os passos do método: descreva o negócio, a IA cria 3 truques, a cena de 10 segundos, as 5 perguntas, o teste com 10 clientes e a contagem dos vídeos" height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Como funciona</p>
+<h2>Do seu produto a um teste com 10 clientes, em 4 passos</h2>
+<p class="sub">A IA faz o passo 2. Os outros três são seus, e nenhum precisa de programa.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Você descreve o negócio</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Copia o pedido e preenche 5 linhas: o que vende, quem compra e quando, preço e margem, o que limita o truque (dinheiro, espaço, vigilância sanitária, equipe) e onde o seu cliente já compartilha.</p></div>
+<p class="porque"><span>Por quê</span> A ideia boa depende do seu cliente e do seu bolso. Sem esses dados, a IA sugere coisa genérica ou cara.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>A IA propõe três truques</h3></header>
+<div class="quem"><span class="tag ia">A IA</span><p>Para cada truque: a ideia em uma frase, a cena quadro a quadro em 10 segundos, por que alguém de fora repostaria, o custo por unidade, o teste com 10 clientes, os riscos e uma legenda que o cliente poderia usar.</p></div>
+<p class="porque"><span>Por quê</span> Três opções lado a lado deixam você escolher pela mais barata de testar. O pedido também manda a IA dizer se a ideia já existe.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>Você passa as 5 perguntas</h3></header>
+<div class="quem"><span class="tag">Você</span><p>O produto continua o mesmo? A cena cabe em 10 segundos e se entende sem legenda? Alguém de fora repostaria? Dá para testar com 10 clientes sem pesar? O truque é seu, ou usa personagem ou marca de outro dono?</p></div>
+<p class="porque"><span>Por quê</span> É onde você descarta a ideia cara, perigosa ou emprestada antes de gastar um real.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>Você testa uma semana e conta os vídeos</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Entrega o truque a 10 clientes, sem pedir post e sem dar desconto em troca. No fim, conta quantos postaram o vídeo sozinhos.</p></div>
+<p class="porque"><span>Por quê</span> É o único número que diz se a cena funciona com o seu cliente. Se você pedir o post, mede o pedido, não a cena.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Os 3 exemplos</p>
+<h2>A mesma receita em três negócios</h2>
+<p class="sub">O exemplo 1 é a leitura de um caso que circula nas redes. Os exemplos 2 e 3 são negócios inventados: as ideias foram escritas por uma IA criativa (o GPT 6.3 Astra, da OpenAI, a dona do ChatGPT) a partir do pedido mestre. Os custos são estimativas dela, para conferir na sua cidade.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan cena-torta" data-cena="4" data-ms="900"><div class="ctl"><span>A cena da torta, em 10 s</span><button data-btn="" type="button">Pausar</button></div>
+<div class="palco">
+<div class="tampa" data-at="1"></div>
+<div class="saia" data-at="2"></div>
+<div class="boneca"></div>
+<div class="prato"></div>
+<span class="flash" data-at="3">📱 gravando</span>
+</div>
+<ol class="linha">
+<li data-at="0"><b>0–2 s</b> torta coberta</li>
+<li data-at="1"><b>2–5 s</b> levanta a capa</li>
+<li data-at="2"><b>5–8 s</b> o vestido de creme cai</li>
+<li data-at="3"><b>8–10 s</b> a festa grava</li>
+</ol>
+</div>
+<div class="jl-txt">
+<p class="num">Exemplo 1 · confeitaria</p>
+<h3>A torta da boneca que vira princesa</h3>
+<p class="bom">Um bolo comum, com um truque que transforma a entrega numa cena.</p>
+<p>A torta vem com uma boneca no topo, coberta por uma capa de plástico. Ao levantar a capa, a saia de creme cai em volta da boneca e ela "vira" uma princesa. A ocasião ideal é o aniversário infantil, quando o momento de abrir pesa tanto quanto o sabor.</p>
+<p class="analogia"><b>Por que alguém repostaria:</b> surpresa da criança e orgulho de quem deu o presente. O caso diz que os clientes gravam e que a confeitaria alcança gente nova sem anúncio, mas não traz números.</p>
+<ul class="chips"><li>custo: não informado no caso</li><li>⚠ boneca de personagem famoso tem dono</li><li>⚠ peça pequena perto de criança</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan cena-ficha" data-cena="4" data-ms="900"><div class="ctl"><span>A ficha da oficina, em 10 s</span><button data-btn="" type="button">Pausar</button></div>
+<div class="ficha">
+<p class="f-cab">🔧 Diagnóstico extra · edição divertida</p>
+<p class="f-l">Óleo trocado ✓ · Freios ✓ · Pneus ✓</p>
+<div class="f-aba-area">
+<p class="f-rev" data-at="2">Passageiro que nunca ajuda na gasolina</p>
+<div class="f-aba" data-at="1"><span>Levante a aba para descobrir</span></div>
+</div>
+</div>
+<p class="balao" data-at="3">"Esse aqui não tem conserto."</p>
+<p class="custo-l" data-at="4">R$ 0,80 por ficha · R$ 8 para 10 clientes (estimativa)</p>
+</div>
+<div class="jl-txt">
+<p class="num">Exemplo 2 · oficina mecânica (inventado)</p>
+<h3>O diagnóstico secreto</h3>
+<p class="bom">Na retirada do carro, uma ficha de brincadeira com uma aba que esconde o "defeito" do motorista.</p>
+<p>O serviço mecânico não muda. No balcão, o mecânico entrega uma ficha que diz, claramente, que é brincadeira, separada do relatório técnico. O cliente levanta a aba e lê o "defeito": "passageiro que nunca ajuda na gasolina", "família perguntando se já chegou". A IA propôs ainda uma carta "escrita pelo carro" e um troféu de papel.</p>
+<p class="analogia"><b>Por que alguém repostaria:</b> a piada já traz um destinatário, aquele amigo da carona. O vídeo funciona como meme, mesmo para quem não conhece a oficina.</p>
+<ul class="chips"><li>teste: 10 clientes em 5 dias</li><li>⚠ nada de piada sobre aparência, idade ou dinheiro</li><li>⚠ entrega no balcão, com o carro parado</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan cena-livro" data-cena="4" data-ms="900"><div class="ctl"><span>O marcador da livraria, em 10 s</span><button data-btn="" type="button">Pausar</button></div>
+<div class="mesa">
+<div class="livro"><span></span></div>
+<div class="marcador">
+<p class="m-fora" data-at="0">Você acha que escolheu este livro?<small>Abra para descobrir por que ele escolheu você.</small></p>
+<p class="m-dentro" data-at="2">"Você precisava de uma desculpa para desacelerar."</p>
+</div>
+</div>
+<p class="envia" data-at="3">↗ enviado para uma amiga</p>
+<p class="custo-l" data-at="4">R$ 0,50 por marcador · R$ 5 para 10 clientes (estimativa)</p>
+</div>
+<div class="jl-txt">
+<p class="num">Exemplo 3 · livraria de bairro (inventado)</p>
+<h3>O livro escolheu você</h3>
+<p class="bom">No caixa, um marcador dobrado com uma mensagem que "explica" por que aquele livro chegou agora.</p>
+<p>Por fora, a pergunta: "Você acha que escolheu este livro?". Por dentro, uma entre dezenas de mensagens escritas pela livraria, como "Talvez este seja o começo da sua próxima fase". O cliente abre na frente da câmera e lê. A IA disse que a ideia lembra biscoito da sorte e já existe em outras formas; a novidade é o livro "responder".</p>
+<p class="analogia"><b>Por que alguém repostaria:</b> a frase vira indireta ou conselho para mandar a um amigo que está vivendo aquilo.</p>
+<ul class="chips"><li>teste: 10 clientes numa semana</li><li>⚠ mensagens próprias, sem citar autor famoso</li><li>⚠ brincadeira, não previsão</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>Torta-princesa</th><th>Diagnóstico secreto</th><th>O livro escolheu você</th></tr></thead>
+<tbody>
+<tr><th>Negócio</th><td>confeitaria (caso real)</td><td>oficina (inventado)</td><td>livraria (inventado)</td></tr>
+<tr><th>O truque</th><td>a capa sai e o vestido de creme cai</td><td>a aba da ficha revela o "defeito" do motorista</td><td>o marcador abre e revela a mensagem</td></tr>
+<tr><th>Custo por unidade</th><td>não informado</td><td>R$ 0,80 (estimativa da IA)</td><td>R$ 0,50 (estimativa da IA)</td></tr>
+<tr><th>Motivo para gravar</th><td>surpresa e presente</td><td>humor com destinatário</td><td>identificação pessoal</td></tr>
+<tr><th>Risco principal</th><td>personagem com dono; peça pequena</td><td>piada que constrange o cliente</td><td>parecer previsão de verdade, e não brincadeira</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Questões importantes</p>
+<h2>Duas perguntas antes de testar</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>Isso vai viralizar?</h3>
+<p class="sub">Ninguém garante. O método aumenta a chance de um cliente gravar, porque entrega uma cena pronta e um motivo para mostrar. Alcance depende de muita coisa fora do seu controle.</p>
+<div class="duas">
+<div class="bloco">
+<h3>O que o método faz</h3>
+<ul class="lista sim">
+<li><div><strong>Dá uma cena curta e filmável</strong><span>a revelação cabe em 10 segundos, na tela do celular.</span></div></li>
+<li><div><strong>Dá um jeito barato de medir</strong><span>10 clientes, uma semana, e a conta de quantos postaram sozinhos.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que ele não faz</h3>
+<ul class="lista">
+<li><div><strong>Prometer número de visualizações</strong><span>nem o caso da torta traz números de alcance.</span></div></li>
+<li><div><strong>Consertar produto ruim</strong><span>o truque enfeita a entrega; o produto continua sendo o motivo de voltar.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> é plantar uma semente boa num canteiro preparado. Você não manda na chuva, mas aumenta muito a chance de nascer, e em uma semana vê se brotou.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>Posso usar personagem famoso ou copiar a ideia de alguém?</h3>
+<p class="sub">Personagem e marca conhecidos têm dono. Usar sem licença num produto que você vende pode dar problema. A ideia de um truque (uma aba, uma capa que levanta) é livre; o desenho do personagem não.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Cuidado com</h3>
+<ul class="lista">
+<li><div><strong>Personagem de desenho ou filme</strong><span>as bonecas do caso da torta lembram personagens conhecidos.</span></div></li>
+<li><div><strong>Comida, fogo e peças pequenas</strong><span>truque com comida passa pela vigilância sanitária; peça pequena perto de criança, por segurança.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Faça assim</h3>
+<ul class="lista sim">
+<li><div><strong>Personagem e texto seus</strong><span>ou licenciados. O pedido mestre já pergunta isso no teste.</span></div></li>
+<li><div><strong>Teste a segurança antes do cliente</strong><span>e deixe claro quando é brincadeira, para ninguém se assustar.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> a receita de bolo de chocolate é de todo mundo. A logomarca da confeitaria famosa, não.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de começar</p>
+<h2>O que você precisa ter, e o que o método não promete</h2>
+<p class="sub"><strong>Dá para fazer tudo pelo celular.</strong> O pedido é texto; a IA responde no mesmo aplicativo.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Você precisa de</h3>
+<ul class="lista sim">
+<li><div><strong>Uma IA de conversa.</strong><span>Claude, ChatGPT ou outra, pelo site ou aplicativo. O pedido é só texto. Os exemplos 2 e 3 foram feitos num plano pago da OpenAI em 15/12/2026; no plano gratuito, ele não foi testado.</span></div></li>
+<li><div><strong>Um tempo para pensar no seu cliente.</strong><span>Para preencher as 5 linhas e ler as três ideias com calma.</span></div></li>
+<li><div><strong>Um pequeno valor para o teste.</strong><span>Nos exemplos inventados, a IA estimou de R$ 5 a R$ 60 para 10 clientes. Faça a cotação na sua cidade.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O método não promete</h3>
+<ul class="lista">
+<li><div><strong>Viralizar.</strong><span>Ele aumenta a chance de alguém gravar; o teste mostra se aconteceu.</span></div></li>
+<li><div><strong>Ideia inédita.</strong><span>O pedido manda a IA dizer quando a ideia já existe no mercado.</span></div></li>
+<li><div><strong>Números certos.</strong><span>Custos e metas dos exemplos são estimativas da IA para negócios inventados.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Na prática</p>
+<h2>Para começar, cole este pedido na sua IA</h2>
+<ol class="tres">
+<li><p>Abra a IA de conversa que você já usa: Claude, ChatGPT ou outra.</p></li>
+<li><p>Copie o pedido abaixo e troque o que está entre colchetes pelo seu negócio.</p></li>
+<li><p>Leia as três ideias, passe as 5 perguntas e escolha a mais barata de testar.</p></li>
+<li><p>Entregue o truque a 10 clientes por uma semana e conte quantos postaram sozinhos.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>Troque só o que está entre [colchetes]. O resto pode ficar igual.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
+</div>
+<pre id="pedidoTxt">Você é um estrategista criativo de produto. Vou te dar um negócio e quero uma proposta de inovação que faça os clientes quererem gravar e compartilhar.
+
+Negócio e produto: [o que você vende, em 2 linhas]
+Cliente típico e ocasião de compra: [quem compra, quando]
+Preço e margem aproximados: [valor]
+Restrições: [orçamento para o truque, vigilância sanitária, espaço, equipe]
+Onde o cliente já compartilha: [Instagram, TikTok, WhatsApp...]
+
+Use este método: produto comum intacto + um truque de entrega que vira cena de revelação + cena de até 10 s e vertical + motivo claro para o cliente gravar + alcance sem anúncio.
+
+Entregue 3 ideias. Para cada uma:
+1. O truque, em uma frase.
+2. A cena de revelação, quadro a quadro, em 10 s.
+3. Por que alguém sem relação com o negócio repostaria.
+4. Custo do truque por unidade e como testar com 10 clientes em uma semana.
+5. A métrica do teste: quantos vídeos os clientes postaram sozinhos.
+6. Riscos: direitos autorais, segurança, higiene, expectativa.
+7. Legenda e hashtag que o cliente poderia usar.
+
+Regras: não prometa viralização nem invente números de alcance. Se a ideia já existe no mercado, diga. Priorize a que custa menos para testar.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Quer só entender, sem testar?</h3><p class="mut">Leia os <a href="#jeitos">3 exemplos</a> acima. As respostas completas da IA, com as três ideias de cada negócio, estão <a href="https://github.com/inematds/ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">nesta pasta do projeto</a>.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há programa para instalar: o método é texto. Ele está no repositório (a pasta pública do projeto no GitHub, um site de projetos abertos) <a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">github.com/inematds/ideia-compartilhavel</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Não. O método completo, com os 5 elementos, as 5 perguntas e os limites, está na <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">página do método</a>, e o resumo do projeto na <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/README.md" target="_blank" rel="noopener">página inicial do repositório</a>.</p></div>
+</div>
+</div></div></section>
+
+<!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Perguntas</p>
+<h2>Perguntas antes de começar</h2>
+<div class="faq">
+<details><summary>Preciso programar?</summary><p>Não. Você copia o pedido, troca os colchetes pelo seu negócio e cola na IA. Nada para instalar.</p></details>
+<details><summary>Qual IA eu uso?</summary><p>Qualquer IA de conversa por texto, como o Claude ou o ChatGPT. O pedido é só texto. Os exemplos 2 e 3 foram escritos pelo GPT 6.3 Astra, uma IA da OpenAI (a dona do ChatGPT), sem nenhuma configuração especial.</p></details>
+<details><summary>Custa alguma coisa?</summary><p>O método é grátis. O custo é o do truque que você escolher testar: nos exemplos inventados, a IA estimou R$ 5 (marcador da livraria) e R$ 8 (ficha da oficina) para 10 clientes. Confira os preços na sua cidade.</p></details>
+<details><summary>E se a IA sugerir algo que já existe?</summary><p>O pedido manda ela avisar. Ideia conhecida pode funcionar no seu bairro, com o seu cliente; é para isso que serve o teste com 10.</p></details>
+<details><summary>Posso pedir para o cliente postar?</summary><p>Durante a semana de teste, não, nem dar desconto em troca do post. Se você pedir, mede o seu pedido, não a força da cena. Depois do teste, fique à vontade.</p></details>
+<details><summary>Quantos vídeos é um bom resultado?</summary><p>Não há número oficial. Nos exemplos, a IA sugeriu 3 em 10 como critério para decidir se continua, não como previsão. Dez clientes dão um primeiro sinal, não uma prova.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Que momento da sua entrega o seu cliente filmaria hoje?</h2>
+<p>O método Ideia compartilhável é grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar o pedido</a></div>
+<p class="tresv"><a href="https://github.com/inematds/ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">O método completo</a><a href="https://github.com/inematds/ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">Os 3 exemplos</a><a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">O projeto no GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé">
+    <span>Ideia compartilhável · kit do INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema escuro", "copiado": "Copiado", "avisoCopiado": "Pedido copiado.", "selecione": "Selecione o texto e copie", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='ideia-compartilhavel-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
