@@ -294,10 +294,10 @@
 .cena-ficha .ficha{background:#fffbeb;color:#1a1a22;border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .cena-ficha .f-cab{margin:0;font:800 .82rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px dashed #1a1a22;padding-bottom:6px}
 .cena-ficha .f-l{margin:8px 0;font-size:.82rem}
-.cena-ficha .f-aba-area{position:relative;min-height:74px;perspective:500px}
+.cena-ficha .f-aba-area{position:relative;min-height:74px}
 .cena-ficha .f-rev{margin:0;padding:12px;font:800 1rem/1.25 Sora,sans-serif;text-transform:uppercase;text-align:center;color:#991b1b}
-.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}
-.cena-ficha .f-aba.on{transform:rotateX(-170deg)}
+.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}.cena-ficha .f-aba span{transition:opacity .2s}
+.cena-ficha .f-aba.on{transform:scaleY(.1)}.cena-ficha .f-aba.on span{opacity:0}
 .cena-ficha .balao{margin:12px 0 0;display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 2px;padding:8px 12px;font-weight:600}
 .scan .custo-l{margin:10px 0 0;font:600 .78rem Sora,sans-serif;color:var(--mut)}
 .cena-livro .mesa{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:stretch}
@@ -340,7 +340,7 @@
 <a class="btn ghost" href="#jeitos">Ver os 3 exemplos</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. Funciona na IA de conversa que você já usa, como o Claude ou o ChatGPT.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. É só texto: você cola na IA de conversa que já usa, como o Claude ou o ChatGPT.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sem programar: você copia um pedido e preenche 5 linhas sobre o seu negócio.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 exemplos prontos: confeitaria, oficina mecânica e livraria.</span></li>
 </ul>

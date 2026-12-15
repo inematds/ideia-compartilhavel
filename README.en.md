@@ -17,26 +17,26 @@ Full guide (landing page and step-by-step instructions) **https://inematds.githu
 Replace only the text inside the brackets:
 
 ```
-You’re a creative product strategist. I’ll describe a business, and I want you to come up with a new idea that makes customers want to film and share their experience.
+You’re a creative product strategist. I’ll describe a business. Suggest a new way to make customers want to film and share their experience.
 
 Business and product: [what you sell, in 2 lines]
-Typical customer and purchase occasion: [who buys and when]
-Approximate price and margin: [amount]
-Constraints: [budget for the surprise, health regulations, space, staffing]
+Typical customer and buying occasion: [who buys and when]
+Approximate price and margin: [amounts]
+Constraints: [budget for the trick, health regulations, space, staffing]
 Where customers already share: [Instagram, TikTok, WhatsApp...]
 
-Use this method: keep the everyday product as it is + add a surprise to the handoff that creates a reveal + make the scene vertical and no longer than 10 seconds + give customers a clear reason to film it + reach people without paid ads.
+Use this method: keep the everyday product as it is + add a trick that turns handing it over into a reveal + keep the clip vertical and at most 10 seconds long + give customers a clear reason to film + reach people without ads.
 
 Give me 3 ideas. For each one:
-1. Describe the surprise in one sentence.
-2. Break down the 10-second reveal shot by shot.
-3. Explain why someone with no connection to the business would repost it.
-4. Estimate the cost of the surprise per unit and explain how to test it with 10 customers in one week.
-5. Define the test metric: how many videos customers post on their own.
-6. List the risks: copyright, safety, hygiene, and customer expectations.
-7. Suggest a caption and hashtag a customer could use.
+1. The trick in one sentence.
+2. The reveal, shot by shot, in 10 seconds.
+3. Why someone with no connection to the business would repost it.
+4. The cost of the trick per unit and how to test it with 10 customers in one week.
+5. What to count in the test: how many videos customers posted on their own.
+6. Risks: copyright, safety, hygiene, and customer expectations.
+7. A caption and hashtag the customer could use.
 
-Rules: Don’t promise that anything will go viral or make up reach figures. If the idea already exists on the market, say so. Put the cheapest idea to test first.
+Rules: Don’t promise it will go viral or make up reach numbers. Say if the idea is already on the market. Prioritize the cheapest one to test.
 ```
 
 ## Contents

@@ -294,10 +294,10 @@
 .cena-ficha .ficha{background:#fffbeb;color:#1a1a22;border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .cena-ficha .f-cab{margin:0;font:800 .82rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px dashed #1a1a22;padding-bottom:6px}
 .cena-ficha .f-l{margin:8px 0;font-size:.82rem}
-.cena-ficha .f-aba-area{position:relative;min-height:74px;perspective:500px}
+.cena-ficha .f-aba-area{position:relative;min-height:74px}
 .cena-ficha .f-rev{margin:0;padding:12px;font:800 1rem/1.25 Sora,sans-serif;text-transform:uppercase;text-align:center;color:#991b1b}
-.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}
-.cena-ficha .f-aba.on{transform:rotateX(-170deg)}
+.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}.cena-ficha .f-aba span{transition:opacity .2s}
+.cena-ficha .f-aba.on{transform:scaleY(.1)}.cena-ficha .f-aba.on span{opacity:0}
 .cena-ficha .balao{margin:12px 0 0;display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 2px;padding:8px 12px;font-weight:600}
 .scan .custo-l{margin:10px 0 0;font:600 .78rem Sora,sans-serif;color:var(--mut)}
 .cena-livro .mesa{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:stretch}
@@ -328,19 +328,19 @@
 <header class="hero" id="top"><div class="wrap">
 <div class="h-top">
 <h1>
-<span class="marcao"><span class="nm">Idea compartible</span> <span class="esp">El método para que el cliente grabe tu entrega</span></span><span class="vh">: </span>
+<span class="marcao"><span class="nm">Idea compartible</span> <span class="esp">El método para que tu cliente grabe la entrega</span></span><span class="vh">: </span>
 <span class="manchete"><span class="l">Tu producto es bueno.</span> <span class="l">Nadie graba la entrega.</span> <span class="l"><em>La IA crea esa escena.</em></span></span>
 </h1>
-<p class="lead">Un cliente satisfecho vuelve, pero casi nunca graba lo que compró. Su video puede dar a conocer tu negocio a más gente sin pagar anuncios. Le describes tu producto a una IA creativa y recibes tres ideas para la entrega. Cada una incluye una escena de 10 segundos, el costo y una prueba con 10 clientes.</p>
+<p class="lead">Un cliente satisfecho vuelve, pero casi nunca graba lo que compró. Su video puede dar a conocer tu negocio a más gente sin pagar anuncios. Describe tu producto a una IA creativa y recibe tres ideas para la entrega, cada una con una escena de 10 segundos, su costo y una prueba con 10 clientes.</p>
 </div>
-<figure class="f2"><img alt="Banner de Idea compartible: el cliente graba tu entrega" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<figure class="f2"><img alt="Banner de Idea compartible: tu cliente graba la entrega" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
 <a class="btn ghost" href="#jeitos">Ver los 3 ejemplos</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis. Funciona en el chat de IA que ya usas, como Claude o ChatGPT.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis. Solo tienes que pegar el texto en la IA con la que ya conversas, como Claude o ChatGPT.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sin programar. Copias la instrucción y completas 5 líneas sobre tu negocio.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 ejemplos listos para usar: pastelería, taller mecánico y librería.</span></li>
 </ul>
@@ -365,6 +365,8 @@
 <p class="analogia"><b>Como en el día a día:</b> es como invitar a un publicista a tomar un café. Le cuentas qué vendes y a quién, y te propone tres ideas. Tú decides cuál probar y cuánto gastar.</p>
 </div></div></section>
 
+
+
 <section id="quem"><div class="wrap">
 <p class="kicker">Para quién</p>
 <h2>Es para ti si…</h2>
@@ -383,6 +385,8 @@
 <p class="usa"><b>Usa:</b> la instrucción y el ejemplo de la librería</p></article>
 </div>
 </div></section>
+
+
 
 <section id="passos"><div class="wrap">
 <figure class="largo topo-sec"><img alt="Banner con los pasos del método: describe tu negocio, la IA crea 3 trucos, la escena de 10 segundos, las 5 preguntas, la prueba con 10 clientes y el conteo de videos" height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
@@ -409,10 +413,12 @@
 <article class="passo">
 <header><span class="n">4</span><h3>Prueba el truco una semana y cuenta los videos</h3></header>
 <div class="quem"><span class="tag">Tú</span><p>Prueba el truco con 10 clientes, sin pedirles que publiquen el video ni ofrecerles un descuento a cambio. Al final, cuenta cuántos lo publicaron por iniciativa propia.</p></div>
-<p class="porque"><span>Por qué</span> Es el único número que te dice si la escena funciona con tus clientes. Si les pides que publiquen el video, el conteo refleja cuántos aceptaron hacerlo.</p>
+<p class="porque"><span>Por qué</span> Es el único número que te dice si la escena funciona con tus clientes. Si les pides que publiquen, mides tu pedido, no la fuerza de la escena.</p>
 </article>
 </div>
 </div></section>
+
+
 
 <section id="jeitos"><div class="wrap">
 <p class="kicker">Los 3 ejemplos</p>
@@ -502,6 +508,8 @@
 </div>
 </div></section>
 
+
+
 <section id="importantes"><div class="wrap">
 <p class="kicker">Preguntas importantes</p>
 <h2>Dos preguntas antes de probar</h2>
@@ -549,6 +557,8 @@
 </div>
 </div></section>
 
+
+
 <section id="precisa"><div class="wrap">
 <p class="kicker">Antes de empezar</p>
 <h2>Qué necesitas y qué no promete el método</h2>
@@ -572,6 +582,8 @@
 </div>
 </div>
 </div></section>
+
+
 
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">En la práctica</p>
@@ -617,6 +629,8 @@ Reglas: no prometas que el video se hará viral ni inventes cifras de alcance. S
 </div>
 </div></div></section>
 
+
+
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 
 
@@ -627,12 +641,14 @@ Reglas: no prometas que el video se hará viral ni inventes cifras de alcance. S
 <div class="faq">
 <details><summary>¿Necesito saber programar?</summary><p>No. Copia la instrucción, reemplaza lo que está entre corchetes con los datos de tu negocio y pégala en el chat de la IA. No tienes que instalar nada.</p></details>
 <details><summary>¿Qué IA uso?</summary><p>Cualquier IA con la que puedas chatear por escrito, como Claude o ChatGPT. La instrucción es solo texto. Los ejemplos 2 y 3 los escribió GPT 6.3 Astra, una IA de OpenAI (la empresa detrás de ChatGPT), sin ninguna configuración especial.</p></details>
-<details><summary>¿Cuesta algo?</summary><p>El método es gratis. Pagas lo que cueste la idea que decidas probar. En los ejemplos inventados, la IA estimó R$ 5 para el separador de la librería y R$ 8 para la ficha del taller. Ambos costos son para 10 clientes. Consulta los precios en tu ciudad.</p></details>
+<details><summary>¿Cuesta algo?</summary><p>El método es gratis. Pagas lo que cueste la idea que decidas probar. En los ejemplos inventados, la IA estimó R$ 5 para el separador de la librería y R$ 8 para la ficha del taller. Ambos costos son para 10 clientes, en reales brasileños (R$). Consulta los precios en tu ciudad y en tu moneda.</p></details>
 <details><summary>¿Y si la IA sugiere algo que ya existe?</summary><p>La instrucción le pide que te avise. Una idea conocida puede funcionar en tu barrio con tus clientes. Para eso sirve la prueba con 10 clientes.</p></details>
 <details><summary>¿Puedo pedirle al cliente que publique un video?</summary><p>Durante la semana de prueba, evita pedir videos u ofrecer descuentos a cambio de que los publiquen. La prueba mide si lo que preparaste les da ganas de grabar y publicar por su cuenta. Después de la prueba, puedes pedírselo.</p></details>
-<details><summary>¿Cuántos videos se consideran un buen resultado?</summary><p>No hay una cifra oficial. En los ejemplos, la IA sugirió usar 3 videos por cada 10 clientes como referencia para decidir si vale la pena seguir. Con diez clientes puedes hacerte una primera idea.</p></details>
+<details><summary>¿Cuántos videos se consideran un buen resultado?</summary><p>No hay una cifra oficial. En los ejemplos, la IA sugirió usar 3 videos por cada 10 clientes como referencia para decidir si vale la pena seguir. Diez clientes dan una primera señal, no una prueba.</p></details>
 </div>
 </div></div></section>
+
+
 
 <section class="fecho"><div class="wrap">
 <h2>¿Qué momento de tu entrega grabaría hoy tu cliente?</h2>

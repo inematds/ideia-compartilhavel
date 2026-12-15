@@ -294,10 +294,10 @@
 .cena-ficha .ficha{background:#fffbeb;color:#1a1a22;border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .cena-ficha .f-cab{margin:0;font:800 .82rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px dashed #1a1a22;padding-bottom:6px}
 .cena-ficha .f-l{margin:8px 0;font-size:.82rem}
-.cena-ficha .f-aba-area{position:relative;min-height:74px;perspective:500px}
+.cena-ficha .f-aba-area{position:relative;min-height:74px}
 .cena-ficha .f-rev{margin:0;padding:12px;font:800 1rem/1.25 Sora,sans-serif;text-transform:uppercase;text-align:center;color:#991b1b}
-.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}
-.cena-ficha .f-aba.on{transform:rotateX(-170deg)}
+.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}.cena-ficha .f-aba span{transition:opacity .2s}
+.cena-ficha .f-aba.on{transform:scaleY(.1)}.cena-ficha .f-aba.on span{opacity:0}
 .cena-ficha .balao{margin:12px 0 0;display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 2px;padding:8px 12px;font-weight:600}
 .scan .custo-l{margin:10px 0 0;font:600 .78rem Sora,sans-serif;color:var(--mut)}
 .cena-livro .mesa{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:stretch}
@@ -328,24 +328,24 @@
 <header class="hero" id="top"><div class="wrap">
 <div class="h-top">
 <h1>
-<span class="marcao"><span class="nm">Shareable Idea</span> <span class="esp">A method for getting customers to film the handoff</span></span><span class="vh">: </span>
-<span class="manchete"><span class="l">Your product is good.</span> <span class="l">Nobody films the handoff.</span> <span class="l"><em>The AI sets the scene.</em></span></span>
+<span class="marcao"><span class="nm">Shareable Idea</span> <span class="esp">A method that gets customers to film the handoff</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Your product is good.</span> <span class="l">No one films the handoff.</span> <span class="l"><em>The AI creates the scene.</em></span></span>
 </h1>
-<p class="lead">Happy customers come back, but they rarely film what they buy. A customer’s video can help new people discover your business without ads. Describe your product to a creative AI and get three ideas for the handoff. Each comes with a 10-second scene, a cost estimate, and a test you can run with 10 customers.</p>
+<p class="lead">Happy customers come back, but they rarely film what they bought. A customer’s video can help your business reach new people without ads. Describe your product to a creative AI and get three ideas for the handoff. Each idea includes a 10-second scene, the cost, and a way to test it with 10 customers.</p>
 </div>
-<figure class="f2"><img alt="Shareable Idea banner showing a customer filming the handoff" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
+<figure class="f2"><img alt="Shareable Idea banner: A customer films the handoff" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copy the prompt and get started</a>
 <a class="btn ghost" href="#jeitos">See the 3 examples</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free. Works with the AI chat tool you already use, like Claude or ChatGPT.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>It’s free. Just paste the text into the AI chat you already use, like Claude or ChatGPT.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No coding needed. Copy the prompt and fill in 5 lines about your business.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 ready-to-use examples for a bakery, an auto repair shop, and a bookstore.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 ready-to-use examples: a bakery, an auto repair shop, and a bookstore.</span></li>
 </ul>
 </div>
-<figure class="f1"><img alt="A customer holds up a phone to film a box being opened on a store counter" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+<figure class="f1"><img alt="A customer holds a phone and films a box being opened on a store counter" height="733" src="../assets/hero.jpg" width="1100"/></figure>
 </div></header>
 
 <main>
@@ -365,6 +365,8 @@
 <p class="analogia"><b>Like in everyday life:</b> it's like inviting a marketing pro out for coffee. You tell them what you sell and who buys it. They give you three ideas. You decide which one to test and how much to spend.</p>
 </div></div></section>
 
+
+
 <section id="quem"><div class="wrap">
 <p class="kicker">Who it is for</p>
 <h2>It’s for you if…</h2>
@@ -383,6 +385,8 @@
 <p class="usa"><b>Use:</b> the prompt and the bookstore example</p></article>
 </div>
 </div></section>
+
+
 
 <section id="passos"><div class="wrap">
 <figure class="largo topo-sec"><img alt="Banner showing the steps: describe your business, let the AI come up with 3 tricks, plan a 10-second scene, ask 5 questions, test with 10 customers, and count the videos" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
@@ -413,6 +417,8 @@
 </article>
 </div>
 </div></section>
+
+
 
 <section id="jeitos"><div class="wrap">
 <p class="kicker">The 3 examples</p>
@@ -502,6 +508,8 @@
 </div>
 </div></section>
 
+
+
 <section id="importantes"><div class="wrap">
 <p class="kicker">Important questions</p>
 <h2>Two questions before you test</h2>
@@ -549,6 +557,8 @@
 </div>
 </div></section>
 
+
+
 <section id="precisa"><div class="wrap">
 <p class="kicker">Before you start</p>
 <h2>What you’ll need and what the method can’t promise</h2>
@@ -572,6 +582,8 @@
 </div>
 </div>
 </div></section>
+
+
 
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">In practice</p>
@@ -617,6 +629,8 @@ Rules: Don’t promise it will go viral or make up reach numbers. Say if the ide
 </div>
 </div></div></section>
 
+
+
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 
 
@@ -633,6 +647,8 @@ Rules: Don’t promise it will go viral or make up reach numbers. Say if the ide
 <details><summary>How many videos count as a good result?</summary><p>There’s no official number. In the examples, the AI suggested using 3 out of 10 as the cutoff for deciding whether to keep going. It gave that number as a decision rule. With ten customers, you’ll get an early sense of how well the idea works.</p></details>
 </div>
 </div></div></section>
+
+
 
 <section class="fecho"><div class="wrap">
 <h2>What moment in your service would your customer film today?</h2>
