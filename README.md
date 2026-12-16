@@ -6,7 +6,7 @@
 
 ## O que é
 
-Um método gratuito para quem tem um produto ou um negócio pequeno e quer que o cliente pegue o celular e mostre a entrega para os amigos. Você descreve o seu negócio para uma IA criativa (uma IA de conversa, como o Claude ou o ChatGPT) e recebe três truques de entrega, cada um com a cena de 10 segundos, o custo e um teste com 10 clientes. Não precisa programar: é um pedido para copiar e preencher. Não há promessa de viralizar; o teste mostra se a cena funciona com o seu cliente.
+Um método gratuito para quem tem um produto ou um negócio pequeno e quer que o cliente pegue o celular e mostre a entrega para os amigos. Você descreve o seu negócio para uma IA criativa (uma IA de conversa, como o Claude ou o ChatGPT) e recebe três truques em que o próprio produto se transforma na frente da câmera, num momento em que o cliente já está filmando (o parabéns, a abertura do presente). Cada truque passa por 6 critérios: transformação visível em segundos, sem nada para ler; celular já ligado; alguém reagindo; a pergunta "como fizeram isso?"; orgulho de quem posta; truque do produto e original. Bilhete, mensagem ou piada não contam. Não precisa programar: é um pedido para copiar e preencher. Não há promessa de viralizar; o teste com 10 clientes mostra se a cena funciona.
 
 ## 📖 Guia de uso
 
@@ -17,32 +17,38 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/ideia-comp
 Troque só o que está entre colchetes:
 
 ```
-Você é um estrategista criativo de produto. Vou te dar um negócio e quero uma proposta de inovação que faça os clientes quererem gravar e compartilhar.
+Você é um diretor de criação. Quero um truque de produto que deixe as pessoas impressionadas a ponto de filmar e postar sem eu pedir.
 
 Negócio e produto: [o que você vende, em 2 linhas]
-Cliente típico e ocasião de compra: [quem compra, quando]
-Preço e margem aproximados: [valor]
-Restrições: [orçamento para o truque, vigilância sanitária, espaço, equipe]
-Onde o cliente já compartilha: [Instagram, TikTok, WhatsApp...]
+Cliente típico e ocasião de compra: [quem compra, para quê, quando]
+Preço aproximado: [valor]
+Restrições: [orçamento, vigilância sanitária, espaço, equipe]
 
-Use este método: produto comum intacto + um truque de entrega que vira cena de revelação + cena de até 10 s e vertical + motivo claro para o cliente gravar + alcance sem anúncio.
+Referência: uma confeitaria vende uma torta com uma boneca coberta; ao levantar a capa, a saia de creme cai em volta e a boneca vira princesa. Funciona porque o próprio produto se transforma, no momento do parabéns, quando todo mundo já está filmando, com plateia reagindo, e quem posta fica bem na foto.
+
+Toda ideia precisa passar nos 6 critérios. Descarte a que falhar em qualquer um:
+1. Transformação física e visível em até 3 segundos, entendida sem som e sem texto. Bilhete, mensagem, etiqueta ou piada para ler NÃO contam.
+2. Acontece num momento em que o celular já está na mão (festa, presente, chegada, primeira vez).
+3. Tem plateia ou alguém reagindo, e a reação entra no vídeo.
+4. Faz quem vê perguntar "como fizeram isso?".
+5. Quem posta ganha status (bom gosto, a festa que deu, o presente que escolheu).
+6. O truque é do produto ou da embalagem que o entrega, e é original (nada de personagem ou marca com dono).
 
 Entregue 3 ideias. Para cada uma:
 1. O truque, em uma frase.
-2. A cena de revelação, quadro a quadro, em 10 s.
-3. Por que alguém sem relação com o negócio repostaria.
-4. Custo do truque por unidade e como testar com 10 clientes em uma semana.
-5. A métrica do teste: quantos vídeos os clientes postaram sozinhos.
-6. Riscos: direitos autorais, segurança, higiene, expectativa.
-7. Legenda e hashtag que o cliente poderia usar.
+2. A cena, quadro a quadro, em até 10 s, vertical.
+3. Os 6 critérios, um por linha, dizendo como a ideia passa em cada um.
+4. Como funciona por dentro (mecanismo, materiais) e custo por unidade.
+5. Como testar com 10 clientes em uma semana, e a métrica: quantos vídeos eles postaram sozinhos.
+6. Riscos: segurança, higiene, direitos, a cena falhar na hora.
 
-Regras: não prometa viralização nem invente números de alcance. Se a ideia já existe no mercado, diga. Priorize a que custa menos para testar.
+Regras: o "uau" vem antes do custo; só depois de descartar o que não impressiona, escolha a mais barata de testar. Seja honesto: se uma ideia é só "fofa", diga e troque. Se já existe no mercado, diga. Não prometa viralização nem invente números de alcance.
 ```
 
 ## Conteúdo
 
-- [`metodo.md`](metodo.md): os 5 elementos, o teste de 5 perguntas, os limites e o pedido mestre.
-- [`exemplos/`](exemplos/): `01-torta-princesa.md` (leitura de um caso que circula nas redes), `02-oficina.md` e `03-livraria.md` (negócios inventados; as ideias foram escritas pelo GPT 6.3 Astra, uma IA da OpenAI usada pela assinatura do Codex, a partir do pedido mestre; custos são estimativas do modelo).
+- [`metodo.md`](metodo.md): por que o bolo funciona, os 6 critérios, o teste do "uau", os limites e o pedido mestre.
+- [`exemplos/`](exemplos/): `01-torta-princesa.md` (leitura de um caso que circula nas redes), `02-festa-infantil.md` (as asas que se abrem no sopro da vela) e `03-presente-floricultura.md` (a caixa preta que vira girassol). Os dois últimos são negócios inventados; as ideias foram escritas pelo GPT 6.3 Astra, uma IA da OpenAI usada pela assinatura do Codex, a partir do pedido mestre; custos e mecanismos são estimativas do modelo.
 - [`guia/`](guia/): a página do guia em português, inglês e espanhol.
 
 ---
@@ -56,11 +62,11 @@ Escolha do modelo criativo: neste projeto, só pela assinatura (Claude Code ou C
 ## O processo, do início ao fim
 
 1. 🧠 **Caso de partida**: um vídeo curto de uma confeitaria (a torta da boneca-princesa) lido e resumido no exemplo 1. Feito.
-2. 🧠 **Método**: `metodo.md` com os 5 elementos, o teste de 5 perguntas e o pedido mestre. Feito.
-3. 🤖 **Exemplos 2 e 3**: o pedido mestre rodado no Codex da assinatura (`echo "<pedido preenchido>" | codex exec --skip-git-repo-check -`) para uma oficina e uma livraria inventadas. Feito.
-4. 🧠 **Guia PT**: `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, banners e fotos pelo Codex `image_gen` (`gerar-banner.sh`), conferência com `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel`. Feito.
+2. 🧠 **Método**: `metodo.md` com os 6 critérios, o teste do "uau" e o pedido mestre. Feito (revisto em 16/12/2026: a primeira versão aceitava bilhete e piada como revelação).
+3. 🤖 **Exemplos 2 e 3**: o pedido mestre rodado no Codex da assinatura (`codex exec --skip-git-repo-check - < pedido-preenchido.txt`) para um buffet de festa infantil e uma floricultura inventados; o pedido preenchido fica no topo de cada exemplo. Feito (16/12/2026; antes eram uma oficina e uma livraria, trocadas por ideias fracas).
+4. 🧠 **Guia PT**: o texto fica em `~/projetos/output/ideia-compartilhavel-guia/corpo.pt.html` (nunca editar só o `guia/index.html`), montado com `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, banners e fotos pelo Codex `image_gen` (`gerar-banner.sh`), conferência com `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel`. Feito.
 5. 🤖 **Revisor independente**: `claude -p` com o modelo de `~/.claude/runbooks/revisor-independente.md`; nota em `revisor-nota.py`. Feito.
-6. 🤖 **EN e ES**: `novo-guia.py ideia-compartilhavel --idiomas` (tradutor central `inema-traduz`) e banners por idioma (`gerar-banner.sh --lang en|es`). Feito; conferências EN e ES aprovadas.
+6. 🤖 **EN e ES**: `novo-guia.py ideia-compartilhavel --idiomas` (tradutor central `inema-traduz`), correção à mão em `corpo.en/es.html` seguida de `--guarda`, e banners por idioma (`gerar-banner.sh --lang en|es`). Feito.
 7. ⚙️ **Publicação**: `git push` na `main`; o GitHub Pages publica sozinho pelo workflow. Feito (15/12/2026).
 8. 🤖 **Vídeos de demonstração**: um por exemplo, pelo `/explicavideo` no inemaccbot; entram na seção de vídeo do guia (3 idiomas) e aqui no README. Pendente.
 9. 🧠 **Portal e redes**: card no inema.club (`atualiza-portal`), Telegram INEMA.VIBE e Instagram/TikTok, depois dos vídeos. Pendente.

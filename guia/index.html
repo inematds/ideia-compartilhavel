@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ideia compartilhável — a entrega que o seu cliente quer filmar</title>
-<meta name="description" content="Seu produto é bom, mas ninguém filma a entrega. Descreva o seu negócio para uma IA criativa e saia com um truque de entrega que o cliente quer gravar e mostrar.">
+<meta name="description" content="Seu produto é bom, mas ninguém filma a entrega. Descreva o seu negócio para uma IA criativa e saia com um truque em que o próprio produto se transforma na frente da câmera, na hora em que o cliente já está filmando.">
 <meta property="og:title" content="Ideia compartilhável: a entrega que o seu cliente quer filmar">
 <meta property="og:description" content="Uma IA criativa transforma o seu produto numa cena que dá vontade de mostrar. Grátis no inema.club.">
 <meta property="og:image" content="https://inematds.github.io/ideia-compartilhavel/guia/assets/banner.jpg">
@@ -291,25 +291,27 @@
 .scan .linha{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;font-size:.74rem;line-height:1.3}
 .scan .linha li{border-top:3px solid var(--fill);padding-top:5px;color:var(--txt)}
 .scan .linha b{display:block;font-family:Sora,sans-serif}
-.cena-ficha .ficha{background:#fffbeb;color:#1a1a22;border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-.cena-ficha .f-cab{margin:0;font:800 .82rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px dashed #1a1a22;padding-bottom:6px}
-.cena-ficha .f-l{margin:8px 0;font-size:.82rem}
-.cena-ficha .f-aba-area{position:relative;min-height:74px}
-.cena-ficha .f-rev{margin:0;padding:12px;font:800 1rem/1.25 Sora,sans-serif;text-transform:uppercase;text-align:center;color:#991b1b}
-.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}.cena-ficha .f-aba span{transition:opacity .2s}
-.cena-ficha .f-aba.on{transform:scaleY(.1)}.cena-ficha .f-aba.on span{opacity:0}
-.cena-ficha .balao{margin:12px 0 0;display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 2px;padding:8px 12px;font-weight:600}
+.cena-asas .asa{position:absolute;left:50%;bottom:34px;width:104px;height:120px;background:radial-gradient(circle at 50% 45%,#fde68a,#f472b6 50%,#7c3aed);transform:scaleX(.06);transition:transform .7s ease-out,opacity .3s}
+.cena-asas .asa.e{margin-left:-108px;transform-origin:right center;border-radius:80% 10% 30% 70%}
+.cena-asas .asa.d{margin-left:4px;transform-origin:left center;border-radius:10% 80% 70% 30%}
+.cena-asas .asa.on{transform:scaleX(1)}
+.cena-asas .crianca{position:absolute;left:50%;bottom:34px;width:30px;height:50px;margin-left:-15px;border-radius:14px 14px 6px 6px;background:#60a5fa}
+.cena-asas .crianca::before{content:"";position:absolute;left:3px;top:-26px;width:24px;height:24px;border-radius:50%;background:#fcd9b6}
+.cena-asas .bolo{position:absolute;left:50%;bottom:16px;width:96px;height:30px;margin-left:-48px;border-radius:8px;background:linear-gradient(#fbcfe8 0 40%,#f9a8d4 40%)}
+.cena-asas .chama{position:absolute;left:50%;bottom:48px;width:8px;height:12px;margin-left:-4px;border-radius:50% 50% 40% 40%;background:#FACC15;opacity:1!important;transition:opacity .3s}
+.cena-asas .chama.on{opacity:0!important}
+.cena-flor .flor{position:absolute;left:50%;bottom:92px;width:0;height:0}
+.cena-flor .petala{position:absolute;left:-12px;bottom:0;width:24px;height:62px;border-radius:50% 50% 30% 30%;background:linear-gradient(#FACC15,#f59e0b);transform-origin:bottom center;transform:rotate(var(--r)) scaleY(.05);transition:transform .7s ease-out,opacity .3s}
+.cena-flor .petala.on{transform:rotate(var(--r)) scaleY(1)}
+.cena-flor .miolo{position:absolute;left:-20px;bottom:-20px;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle,#dc2626 0 35%,#7c2d12 36%)}
+.cena-flor .caixa{position:absolute;left:50%;bottom:66px;width:64px;height:52px;margin-left:-32px;border-radius:6px;background:#111;border:2px solid #FACC15;opacity:1!important;transition:opacity .4s}
+.cena-flor .caixa.on{opacity:0!important}
+.cena-flor .tampa{position:absolute;left:50%;bottom:118px;width:72px;height:14px;margin-left:-36px;border-radius:6px;background:#111;border:2px solid #FACC15;opacity:1!important;transition:transform .7s ease-in-out}
+.cena-flor .tampa.on{transform:translateY(-130px)}
+.cena-asas .flash,.cena-flor .flash{position:absolute;right:10px;top:10px;font:700 .75rem Sora,sans-serif;background:#ef4444;color:#fff;border-radius:999px;padding:.25em .7em}
+.cena-asas .reage,.cena-flor .reage{position:absolute;left:10px;top:10px;font:700 .8rem Sora,sans-serif;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.25em .7em}
 .scan .custo-l{margin:10px 0 0;font:600 .78rem Sora,sans-serif;color:var(--mut)}
-.cena-livro .mesa{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:stretch}
-.cena-livro .livro{border-radius:4px 10px 10px 4px;background:linear-gradient(90deg,#1e3a8a 0 14%,#2563eb 14%);min-height:150px;position:relative}
-.cena-livro .livro span{position:absolute;left:22px;right:10px;top:20px;height:6px;border-radius:3px;background:#FACC15;box-shadow:0 14px 0 #93c5fd}
-.cena-livro .marcador{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;min-height:150px}
-.cena-livro .m-fora{margin:0;font:800 1rem/1.3 Sora,sans-serif;transition:opacity .4s}
-.cena-livro .m-fora small{display:block;margin-top:6px;font:400 .82rem Inter,sans-serif;color:var(--mut)}
-.cena-livro .m-dentro{position:absolute;inset:12px;margin:0;display:grid;place-items:center;text-align:center;font:italic 700 1.05rem/1.35 Sora,sans-serif;color:var(--amb-t);background:var(--card);opacity:0!important;transition:opacity .5s}
-.cena-livro .m-dentro.on{opacity:1!important}
-.cena-livro .envia{margin:12px 0 0;font:700 .85rem Sora,sans-serif;color:#22c55e}
-@media (prefers-reduced-motion:reduce){.cena-torta .tampa,.cena-torta .saia,.cena-ficha .f-aba,.cena-livro .m-dentro{transition:none}}
+@media (prefers-reduced-motion:reduce){.cena-torta .tampa,.cena-torta .saia,.cena-asas .asa,.cena-asas .chama,.cena-flor .petala,.cena-flor .caixa,.cena-flor .tampa{transition:none}}
 </style>
 </head>
 <body>
@@ -331,7 +333,7 @@
 <span class="marcao"><span class="nm">Ideia compartilhável</span> <span class="esp">O método para o cliente filmar a sua entrega</span></span><span class="vh">: </span>
 <span class="manchete"><span class="l">Seu produto é bom.</span> <span class="l">Ninguém filma a entrega.</span> <span class="l"><em>A IA cria essa cena.</em></span></span>
 </h1>
-<p class="lead">Cliente satisfeito volta, mas quase nunca grava o que comprou, e o vídeo de um cliente pode levar o seu negócio a gente nova sem anúncio. Você descreve o seu produto para uma IA criativa e recebe três truques de entrega, cada um com a cena de 10 segundos, o custo e um teste com 10 clientes.</p>
+<p class="lead">Cliente satisfeito volta, mas quase nunca grava o que comprou, e o vídeo de um cliente pode levar o seu negócio a gente nova sem anúncio. Você descreve o seu produto para uma IA criativa e recebe três truques em que o próprio produto se transforma na frente da câmera, cada um com a cena, o custo e um teste com 10 clientes.</p>
 </div>
 <figure class="f2"><img alt="Banner Ideia compartilhável: o cliente filma a sua entrega" height="788" src="assets/banner.jpg" width="1400"/></figure>
 <div class="h-bot">
@@ -341,8 +343,8 @@
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. É só texto: você cola na IA de conversa que já usa, como o Claude ou o ChatGPT.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sem programar: você copia um pedido e preenche 5 linhas sobre o seu negócio.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 exemplos prontos: confeitaria, oficina mecânica e livraria.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sem programar: você copia um pedido e preenche 4 linhas sobre o seu negócio.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 exemplos prontos: confeitaria, festa infantil e floricultura.</span></li>
 </ul>
 </div>
 <figure class="f1"><img alt="Mão de cliente segurando o celular e filmando a abertura de uma caixa no balcão de uma loja" height="733" src="assets/hero.jpg" width="1100"/></figure>
@@ -357,11 +359,11 @@
 <p class="kicker">Em uma frase</p>
 <p class="frase"><strong>Você quer que o cliente pegue o celular e mostre o seu produto para os amigos.</strong> Este método gratuito traz três coisas:</p>
 <ul class="tres-j">
-<li><b>os 5 elementos</b> de uma entrega que vira cena: produto intacto, truque, cena curta, motivo para gravar, alcance sem anúncio;</li>
-<li><b>o pedido mestre</b>, que você cola numa IA criativa para ela propor três truques para o seu negócio;</li>
+<li><b>os 6 critérios</b> de uma cena que impressiona: o produto se transforma em segundos, num momento em que o celular já está ligado, com alguém reagindo, deixa a pergunta "como fizeram isso?", dá orgulho a quem posta, e o truque é seu;</li>
+<li><b>o pedido mestre</b>, que você cola numa IA criativa para ela propor três truques que passem nos 6;</li>
 <li><b>o teste de uma semana</b> com 10 clientes, que conta quantos postaram o vídeo sozinhos.</li>
 </ul>
-<p class="mut">Não há promessa de viralizar. O método aumenta a chance de alguém gravar; o teste mostra se aconteceu no seu negócio.</p>
+<p class="mut">Bilhete, mensagem ou piada para ler não contam: não impressionam ninguém, e a primeira versão deste método errou ao aceitar isso. Não há promessa de viralizar. O método aumenta a chance de alguém gravar; o teste mostra se aconteceu no seu negócio.</p>
 <h2 style="margin-top:44px">O que é uma "IA criativa"</h2>
 <p class="sub">É uma IA de conversa por texto (o nome técnico é LLM), como o Claude ou o ChatGPT, usada para ter ideias. Você usa pelo site ou pelo aplicativo, na assinatura mensal que já paga ou no plano gratuito (este não foi testado com o pedido). Não precisa configurar nada: é só colar o pedido.</p>
 
@@ -376,19 +378,19 @@
 <h3>Você vende comida ou doce</h3>
 <p>Confeitaria, café, lanchonete. O produto é bom, o cliente elogia, mas a entrega é igual à de todo mundo: caixa, sacola e tchau.</p>
 <p class="usa"><b>Usa:</b> o pedido e o exemplo da torta</p></article>
-<article class="pub"><img alt="Mecânico entregando a chave do carro a um cliente no balcão da oficina" class="quem-img" height="507" loading="lazy" src="assets/quem-servico.jpg" width="760"/>
-<h3>Você presta um serviço</h3>
-<p>Oficina, salão, pet shop, conserto. O momento de devolver o carro, o cabelo ou o bicho é burocrático: pagar, pegar e ir embora.</p>
-<p class="usa"><b>Usa:</b> o pedido e o exemplo da oficina</p></article>
-<article class="pub"><img alt="Dona de livraria embrulhando um livro no caixa" class="quem-img" height="507" loading="lazy" src="assets/quem-loja.jpg" width="760"/>
-<h3>Você tem uma loja pequena</h3>
-<p>Livraria, loja de presentes, papelaria. Você não tem verba de anúncio e quer que o cliente fale de você sem precisar pedir.</p>
-<p class="usa"><b>Usa:</b> o pedido e o exemplo da livraria</p></article>
+<article class="pub"><img alt="Decoradora de festa infantil sorrindo ao lado da mesa do bolo" class="quem-img" height="507" loading="lazy" src="assets/quem-festa.jpg" width="760"/>
+<h3>Você faz festas</h3>
+<p>Buffet, decoração, salão, animação. O parabéns é o momento mais filmado da festa, mas a sua mesa aparece igual à de todo mundo.</p>
+<p class="usa"><b>Usa:</b> o pedido e o exemplo das asas</p></article>
+<article class="pub"><img alt="Florista no balcão segurando uma caixa de presente redonda preta com laço dourado" class="quem-img" height="507" loading="lazy" src="assets/quem-presente.jpg" width="760"/>
+<h3>Você vende presentes</h3>
+<p>Floricultura, cestas, caixas de presente. Quem compra quer ver a cara de quem recebe, e quase sempre filma a abertura.</p>
+<p class="usa"><b>Usa:</b> o pedido e o exemplo da caixa-girassol</p></article>
 </div>
 </div></section>
 
 <section id="passos"><div class="wrap">
-<figure class="largo topo-sec"><img alt="Banner com os passos do método: descreva o negócio, a IA cria 3 truques, a cena de 10 segundos, as 5 perguntas, o teste com 10 clientes e a contagem dos vídeos" height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
+<figure class="largo topo-sec"><img alt="Banner com os passos do método: descreva o negócio, a IA cria 3 truques, o produto se transforma, os 6 critérios, o teste com 10 clientes e a contagem dos vídeos" height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
 <hr class="risco"/>
 <p class="kicker">Como funciona</p>
 <h2>Do seu produto a um teste com 10 clientes, em 4 passos</h2>
@@ -396,18 +398,18 @@
 <div class="passos">
 <article class="passo">
 <header><span class="n">1</span><h3>Você descreve o negócio</h3></header>
-<div class="quem"><span class="tag">Você</span><p>Copia o pedido e preenche 5 linhas: o que vende, quem compra e quando, preço e margem, o que limita o truque (dinheiro, espaço, vigilância sanitária, equipe) e onde o seu cliente já compartilha.</p></div>
+<div class="quem"><span class="tag">Você</span><p>Copia o pedido e preenche 4 linhas: o que vende, quem compra e para quê, o preço e o que limita o truque (dinheiro, espaço, vigilância sanitária, equipe).</p></div>
 <p class="porque"><span>Por quê</span> A ideia boa depende do seu cliente e do seu bolso. Sem esses dados, a IA sugere coisa genérica ou cara.</p>
 </article>
 <article class="passo">
 <header><span class="n">2</span><h3>A IA propõe três truques</h3></header>
-<div class="quem"><span class="tag ia">A IA</span><p>Para cada truque: a ideia em uma frase, a cena quadro a quadro em 10 segundos, por que alguém de fora repostaria, o custo por unidade, o teste com 10 clientes, os riscos e uma legenda que o cliente poderia usar.</p></div>
-<p class="porque"><span>Por quê</span> Três opções lado a lado deixam você escolher pela mais barata de testar. O pedido também manda a IA dizer se a ideia já existe.</p>
+<div class="quem"><span class="tag ia">A IA</span><p>Para cada truque: a ideia em uma frase, a cena quadro a quadro em até 10 segundos, como ela passa em cada um dos 6 critérios, como funciona por dentro e quanto custa, o teste com 10 clientes e os riscos.</p></div>
+<p class="porque"><span>Por quê</span> O pedido manda a IA jogar fora o que é só "fofo" antes de pensar no custo, e dizer quando a ideia já existe.</p>
 </article>
 <article class="passo">
-<header><span class="n">3</span><h3>Você passa as 5 perguntas</h3></header>
-<div class="quem"><span class="tag">Você</span><p>O produto continua o mesmo? A cena cabe em 10 segundos e se entende sem legenda? Alguém de fora repostaria? Dá para testar com 10 clientes sem pesar? O truque é seu, ou usa personagem ou marca de outro dono?</p></div>
-<p class="porque"><span>Por quê</span> É onde você descarta a ideia cara, perigosa ou emprestada antes de gastar um real.</p>
+<header><span class="n">3</span><h3>Você confere os 6 critérios</h3></header>
+<div class="quem"><span class="tag">Você</span><p>O produto se transforma em até 3 segundos, sem ninguém precisar ler nada? Acontece quando o celular já está ligado? Tem alguém reagindo? Faz perguntar "como fizeram isso?"? Quem posta fica bem na foto? O truque é do produto e é seu? E o teste final: um desconhecido, rolando o feed sem som, pararia e diria "uau"?</p></div>
+<p class="porque"><span>Por quê</span> É onde você descarta a ideia morna, perigosa ou emprestada antes de gastar um real. Só entre as que sobram você escolhe a mais barata.</p>
 </article>
 <article class="passo">
 <header><span class="n">4</span><h3>Você testa uma semana e conta os vídeos</h3></header>
@@ -419,8 +421,8 @@
 
 <section id="jeitos"><div class="wrap">
 <p class="kicker">Os 3 exemplos</p>
-<h2>A mesma receita em três negócios</h2>
-<p class="sub">O exemplo 1 é a leitura de um caso que circula nas redes. Os exemplos 2 e 3 são negócios inventados: as ideias foram escritas por uma IA criativa (o GPT 6.3 Astra, da OpenAI, a dona do ChatGPT) a partir do pedido mestre. Os custos são estimativas dela, para conferir na sua cidade.</p>
+<h2>O produto se transforma quando o celular já está ligado</h2>
+<p class="sub">O exemplo 1 é a leitura de um caso que circula nas redes. Os exemplos 2 e 3 são negócios inventados: as ideias foram escritas por uma IA criativa (o GPT 6.3 Astra, da OpenAI, a dona do ChatGPT) a partir do pedido mestre. Custos e mecanismos são estimativas dela, para conferir com um protótipo.</p>
 <div class="jeitos-l">
 <article class="jeito-l">
 <div class="scan cena-torta" data-cena="4" data-ms="900"><div class="ctl"><span>A cena da torta, em 10 s</span><button data-btn="" type="button">Pausar</button></div>
@@ -443,63 +445,72 @@
 <h3>A torta da boneca que vira princesa</h3>
 <p class="bom">Um bolo comum, com um truque que transforma a entrega numa cena.</p>
 <p>A torta vem com uma boneca no topo, coberta por uma capa de plástico. Ao levantar a capa, a saia de creme cai em volta da boneca e ela "vira" uma princesa. A ocasião ideal é o aniversário infantil, quando o momento de abrir pesa tanto quanto o sabor.</p>
-<p class="analogia"><b>Por que alguém repostaria:</b> surpresa da criança e orgulho de quem deu o presente. O caso diz que os clientes gravam e que a confeitaria alcança gente nova sem anúncio, mas não traz números.</p>
+<p class="analogia"><b>Por que impressiona:</b> o próprio bolo se transforma no parabéns, quando todo mundo já está filmando; a cara da criança entra no vídeo, e quem deu a festa fica bem na foto. O caso diz que a confeitaria alcança gente nova sem anúncio, mas não traz números.</p>
 <ul class="chips"><li>custo: não informado no caso</li><li>⚠ boneca de personagem famoso tem dono</li><li>⚠ peça pequena perto de criança</li></ul>
 </div>
 </article>
 <article class="jeito-l">
-<div class="scan cena-ficha" data-cena="4" data-ms="900"><div class="ctl"><span>A ficha da oficina, em 10 s</span><button data-btn="" type="button">Pausar</button></div>
-<div class="ficha">
-<p class="f-cab">🔧 Diagnóstico extra · edição divertida</p>
-<p class="f-l">Óleo trocado ✓ · Freios ✓ · Pneus ✓</p>
-<div class="f-aba-area">
-<p class="f-rev" data-at="2">Passageiro que nunca ajuda na gasolina</p>
-<div class="f-aba" data-at="1"><span>Levante a aba para descobrir</span></div>
+<div class="scan cena-asas" data-cena="4" data-ms="900"><div class="ctl"><span>As asas no parabéns, em 10 s</span><button data-btn="" type="button">Pausar</button></div>
+<div class="palco">
+<div class="asa e" data-at="2"></div>
+<div class="asa d" data-at="2"></div>
+<div class="crianca"></div>
+<div class="bolo"></div>
+<span class="chama" data-at="1"></span>
+<span class="flash" data-at="0">📱 gravando</span>
+<span class="reage" data-at="3">👏 uau!</span>
 </div>
-</div>
-<p class="balao" data-at="3">"Esse aqui não tem conserto."</p>
-<p class="custo-l" data-at="4">R$ 0,80 por ficha · R$ 8 para 10 clientes (estimativa)</p>
+<ol class="linha">
+<li data-at="0"><b>0–2 s</b> o parabéns, todos filmando</li>
+<li data-at="1"><b>2–3 s</b> a criança sopra a vela</li>
+<li data-at="2"><b>3–5 s</b> as asas se abrem</li>
+<li data-at="3"><b>5–9 s</b> pais e convidados reagem</li>
+</ol>
 </div>
 <div class="jl-txt">
-<p class="num">Exemplo 2 · oficina mecânica (inventado)</p>
-<h3>O diagnóstico secreto</h3>
-<p class="bom">Na retirada do carro, uma ficha de brincadeira com uma aba que esconde o "defeito" do motorista.</p>
-<p>O serviço mecânico não muda. No balcão, o mecânico entrega uma ficha que diz, claramente, que é brincadeira, separada do relatório técnico. O cliente levanta a aba e lê o "defeito": "passageiro que nunca ajuda na gasolina", "família perguntando se já chegou". A IA propôs ainda uma carta "escrita pelo carro" e um troféu de papel.</p>
-<p class="analogia"><b>Por que alguém repostaria:</b> a piada já traz um destinatário, aquele amigo da carona. O vídeo funciona como meme, mesmo para quem não conhece a oficina.</p>
-<ul class="chips"><li>teste: 10 clientes em 5 dias</li><li>⚠ nada de piada sobre aparência, idade ou dinheiro</li><li>⚠ entrega no balcão, com o carro parado</li></ul>
+<p class="num">Exemplo 2 · buffet de festa infantil (inventado)</p>
+<h3>A criança ganha asas</h3>
+<p class="bom">No sopro da vela, duas asas gigantes se abrem atrás do aniversariante.</p>
+<p>Na decoração atrás da mesa do bolo há dois botões de flor fechados. Quando a criança sopra a vela, um funcionário escondido atrás do painel puxa uma alavanca, e os botões se desdobram em asas de tecido plissado e varetas leves, com cerca de 1,60 m de ponta a ponta. Ninguém precisa pedir para filmar: é o parabéns, e os celulares já estão gravando. A IA propôs ainda uma girafa baixinha cujo pescoço cresce quase um metro, carregando as lembrancinhas.</p>
+<p class="analogia"><b>Por que impressiona:</b> a criança parece ganhar poderes na própria festa, e quem vê pergunta como asas daquele tamanho cabiam em duas flores. Os pais postam porque deram a festa mais bonita do bairro.</p>
+<ul class="chips"><li>protótipo: cerca de R$ 95 (estimativa da IA)</li><li>⚠ asas presas ao cenário, longe do rosto</li><li>⚠ uma asa pode abrir antes da outra: ensaie</li></ul>
 </div>
 </article>
 <article class="jeito-l">
-<div class="scan cena-livro" data-cena="4" data-ms="900"><div class="ctl"><span>O marcador da livraria, em 10 s</span><button data-btn="" type="button">Pausar</button></div>
-<div class="mesa">
-<div class="livro"><span></span></div>
-<div class="marcador">
-<p class="m-fora" data-at="0">Você acha que escolheu este livro?<small>Abra para descobrir por que ele escolheu você.</small></p>
-<p class="m-dentro" data-at="2">"Você precisava de uma desculpa para desacelerar."</p>
+<div class="scan cena-flor" data-cena="4" data-ms="900"><div class="ctl"><span>A caixa-girassol, em 8 s</span><button data-btn="" type="button">Pausar</button></div>
+<div class="palco">
+<div class="flor"><i class="petala" style="--r:0deg" data-at="2"></i><i class="petala" style="--r:30deg" data-at="2"></i><i class="petala" style="--r:60deg" data-at="2"></i><i class="petala" style="--r:90deg" data-at="2"></i><i class="petala" style="--r:120deg" data-at="2"></i><i class="petala" style="--r:150deg" data-at="2"></i><i class="petala" style="--r:180deg" data-at="2"></i><i class="petala" style="--r:210deg" data-at="2"></i><i class="petala" style="--r:240deg" data-at="2"></i><i class="petala" style="--r:270deg" data-at="2"></i><i class="petala" style="--r:300deg" data-at="2"></i><i class="petala" style="--r:330deg" data-at="2"></i><i class="miolo" data-at="2"></i></div>
+<div class="caixa" data-at="2"></div>
+<div class="tampa" data-at="1"></div>
+<span class="flash" data-at="0">📱 gravando</span>
+<span class="reage" data-at="3">🙌 mãos no rosto</span>
 </div>
-</div>
-<p class="envia" data-at="3">↗ enviado para uma amiga</p>
-<p class="custo-l" data-at="4">R$ 0,50 por marcador · R$ 5 para 10 clientes (estimativa)</p>
+<ol class="linha">
+<li data-at="0"><b>0–1 s</b> caixa preta com laço</li>
+<li data-at="1"><b>1–2 s</b> levanta a tampa</li>
+<li data-at="2"><b>2–4 s</b> as paredes viram pétalas</li>
+<li data-at="3"><b>4–8 s</b> quem recebe reage</li>
+</ol>
 </div>
 <div class="jl-txt">
-<p class="num">Exemplo 3 · livraria de bairro (inventado)</p>
-<h3>O livro escolheu você</h3>
-<p class="bom">No caixa, um marcador dobrado com uma mensagem que "explica" por que aquele livro chegou agora.</p>
-<p>Por fora, a pergunta: "Você acha que escolheu este livro?". Por dentro, uma entre dezenas de mensagens escritas pela livraria, como "Talvez este seja o começo da sua próxima fase". O cliente abre na frente da câmera e lê. A IA disse que a ideia lembra biscoito da sorte e já existe em outras formas; a novidade é o livro "responder".</p>
-<p class="analogia"><b>Por que alguém repostaria:</b> a frase vira indireta ou conselho para mandar a um amigo que está vivendo aquilo.</p>
-<ul class="chips"><li>teste: 10 clientes numa semana</li><li>⚠ mensagens próprias, sem citar autor famoso</li><li>⚠ brincadeira, não previsão</li></ul>
+<p class="num">Exemplo 3 · floricultura e presentes (inventado)</p>
+<h3>A caixa que vira girassol</h3>
+<p class="bom">Ao levantar a tampa, uma caixa preta de 24 cm se abre num girassol amarelo de 60 cm.</p>
+<p>O presente chega numa caixa redonda preta com laço dourado. A tampa segura as paredes; quando a pessoa a levanta, elas caem para fora pelo próprio peso e viram as pétalas de um girassol de uns 60 cm, com as flores naturais no miolo. Por fora a caixa é preta, por dentro é amarela: muda tamanho, forma e cor de uma vez. Caixas que se abrem em pétalas já existem; a proposta é a caixa inteira sumir e virar uma flor só. A IA propôs ainda um buquê que solta uma cascata de flores de quase um metro e uma caixa de chocolates que ergue um jardim de três andares quando se puxa a gaveta.</p>
+<p class="analogia"><b>Por que impressiona:</b> quem recebe leva as mãos ao rosto na frente de todos, e quem deu o presente fica como quem acertou em cheio. A pergunta "como coube isso na caixa?" puxa os comentários.</p>
+<ul class="chips"><li>R$ 9,50 a mais por presente (estimativa da IA)</li><li>⚠ cinta para não abrir no caminho</li><li>⚠ espaço livre na mesa para as pétalas</li></ul>
 </div>
 </article>
 </div>
 <div class="tabela-wrap">
 <table class="tabela">
-<thead><tr><th></th><th>Torta-princesa</th><th>Diagnóstico secreto</th><th>O livro escolheu você</th></tr></thead>
+<thead><tr><th></th><th>Torta-princesa</th><th>Asas no parabéns</th><th>Caixa-girassol</th></tr></thead>
 <tbody>
-<tr><th>Negócio</th><td>confeitaria (caso real)</td><td>oficina (inventado)</td><td>livraria (inventado)</td></tr>
-<tr><th>O truque</th><td>a capa sai e o vestido de creme cai</td><td>a aba da ficha revela o "defeito" do motorista</td><td>o marcador abre e revela a mensagem</td></tr>
-<tr><th>Custo por unidade</th><td>não informado</td><td>R$ 0,80 (estimativa da IA)</td><td>R$ 0,50 (estimativa da IA)</td></tr>
-<tr><th>Motivo para gravar</th><td>surpresa e presente</td><td>humor com destinatário</td><td>identificação pessoal</td></tr>
-<tr><th>Risco principal</th><td>personagem com dono; peça pequena</td><td>piada que constrange o cliente</td><td>parecer previsão de verdade, e não brincadeira</td></tr>
+<tr><th>Negócio</th><td>confeitaria (caso real)</td><td>buffet de festa (inventado)</td><td>floricultura (inventado)</td></tr>
+<tr><th>O que se transforma</th><td>a capa sai e o vestido de creme cai</td><td>dois botões de flor viram asas gigantes</td><td>a caixa preta vira um girassol amarelo</td></tr>
+<tr><th>Celular já ligado porque</th><td>é o parabéns</td><td>é o parabéns</td><td>é a abertura do presente</td></tr>
+<tr><th>Custo</th><td>não informado</td><td>cerca de R$ 95 no protótipo, que serve a várias festas (estimativa da IA)</td><td>R$ 9,50 a mais por presente (estimativa da IA)</td></tr>
+<tr><th>Risco principal</th><td>personagem com dono; peça pequena</td><td>mecanismo perto de criança</td><td>abrir no caminho ou travar na hora</td></tr>
 </tbody>
 </table>
 </div>
@@ -515,7 +526,7 @@
 <div class="bloco">
 <h3>O que o método faz</h3>
 <ul class="lista sim">
-<li><div><strong>Dá uma cena curta e filmável</strong><span>a revelação cabe em 10 segundos, na tela do celular.</span></div></li>
+<li><div><strong>Dá uma cena que impressiona</strong><span>o produto se transforma em segundos, quando o celular já está ligado.</span></div></li>
 <li><div><strong>Dá um jeito barato de medir</strong><span>10 clientes, uma semana, e a conta de quantos postaram sozinhos.</span></div></li>
 </ul>
 </div>
@@ -531,19 +542,19 @@
 </div>
 <div class="questao">
 <h3 class="q-tit"><span>2</span>Posso usar personagem famoso ou copiar a ideia de alguém?</h3>
-<p class="sub">Personagem e marca conhecidos têm dono. Usar sem licença num produto que você vende pode dar problema. A ideia de um truque (uma aba, uma capa que levanta) é livre; o desenho do personagem não.</p>
+<p class="sub">Personagem e marca conhecidos têm dono. Usar sem licença num produto que você vende pode dar problema. A ideia de um truque (uma capa que levanta, uma caixa que se abre) é livre; o desenho do personagem não.</p>
 <div class="duas">
 <div class="bloco">
 <h3>Cuidado com</h3>
 <ul class="lista">
 <li><div><strong>Personagem de desenho ou filme</strong><span>as bonecas do caso da torta lembram personagens conhecidos.</span></div></li>
-<li><div><strong>Comida, fogo e peças pequenas</strong><span>truque com comida passa pela vigilância sanitária; peça pequena perto de criança, por segurança.</span></div></li>
+<li><div><strong>Comida, fogo e peças pequenas</strong><span>truque com comida passa pela vigilância sanitária; peça pequena ou mecanismo perto de criança, por segurança.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
 <h3>Faça assim</h3>
 <ul class="lista sim">
-<li><div><strong>Personagem e texto seus</strong><span>ou licenciados. O pedido mestre já pergunta isso no teste.</span></div></li>
+<li><div><strong>Personagem e texto seus</strong><span>ou licenciados. O pedido mestre já cobra isso no critério 6.</span></div></li>
 <li><div><strong>Teste a segurança antes do cliente</strong><span>e deixe claro quando é brincadeira, para ninguém se assustar.</span></div></li>
 </ul>
 </div>
@@ -560,9 +571,9 @@
 <div class="bloco">
 <h3>Você precisa de</h3>
 <ul class="lista sim">
-<li><div><strong>Uma IA de conversa.</strong><span>Claude, ChatGPT ou outra, pelo site ou aplicativo. O pedido é só texto. Os exemplos 2 e 3 foram feitos num plano pago da OpenAI em 15/12/2026; no plano gratuito, ele não foi testado.</span></div></li>
-<li><div><strong>Um tempo para pensar no seu cliente.</strong><span>Para preencher as 5 linhas e ler as três ideias com calma.</span></div></li>
-<li><div><strong>Um pequeno valor para o teste.</strong><span>Nos exemplos inventados, a IA estimou de R$ 5 a R$ 60 para 10 clientes. Faça a cotação na sua cidade.</span></div></li>
+<li><div><strong>Uma IA de conversa.</strong><span>Claude, ChatGPT ou outra, pelo site ou aplicativo. O pedido é só texto. Os exemplos 2 e 3 foram feitos num plano pago da OpenAI em 16/12/2026; no plano gratuito, ele não foi testado.</span></div></li>
+<li><div><strong>Um tempo para pensar no seu cliente.</strong><span>Para preencher as 4 linhas e ler as três ideias com calma.</span></div></li>
+<li><div><strong>Um pequeno valor para o teste.</strong><span>Nos exemplos inventados, a IA estimou R$ 9,50 a mais por presente e cerca de R$ 95 no protótipo das asas, que serve a várias festas. Faça a cotação na sua cidade.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
@@ -582,7 +593,7 @@
 <ol class="tres">
 <li><p>Abra a IA de conversa que você já usa: Claude, ChatGPT ou outra.</p></li>
 <li><p>Copie o pedido abaixo e troque o que está entre colchetes pelo seu negócio.</p></li>
-<li><p>Leia as três ideias, passe as 5 perguntas e escolha a mais barata de testar.</p></li>
+<li><p>Leia as três ideias, confira os 6 critérios e, entre as que passarem, escolha a mais barata de testar.</p></li>
 <li><p>Entregue o truque a 10 clientes por uma semana e conte quantos postaram sozinhos.</p></li>
 </ol>
 <div class="pedido">
@@ -591,32 +602,38 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
 </div>
-<pre id="pedidoTxt">Você é um estrategista criativo de produto. Vou te dar um negócio e quero uma proposta de inovação que faça os clientes quererem gravar e compartilhar.
+<pre id="pedidoTxt">Você é um diretor de criação. Quero um truque de produto que deixe as pessoas impressionadas a ponto de filmar e postar sem eu pedir.
 
 Negócio e produto: [o que você vende, em 2 linhas]
-Cliente típico e ocasião de compra: [quem compra, quando]
-Preço e margem aproximados: [valor]
-Restrições: [orçamento para o truque, vigilância sanitária, espaço, equipe]
-Onde o cliente já compartilha: [Instagram, TikTok, WhatsApp...]
+Cliente típico e ocasião de compra: [quem compra, para quê, quando]
+Preço aproximado: [valor]
+Restrições: [orçamento, vigilância sanitária, espaço, equipe]
 
-Use este método: produto comum intacto + um truque de entrega que vira cena de revelação + cena de até 10 s e vertical + motivo claro para o cliente gravar + alcance sem anúncio.
+Referência: uma confeitaria vende uma torta com uma boneca coberta; ao levantar a capa, a saia de creme cai em volta e a boneca vira princesa. Funciona porque o próprio produto se transforma, no momento do parabéns, quando todo mundo já está filmando, com plateia reagindo, e quem posta fica bem na foto.
+
+Toda ideia precisa passar nos 6 critérios. Descarte a que falhar em qualquer um:
+1. Transformação física e visível em até 3 segundos, entendida sem som e sem texto. Bilhete, mensagem, etiqueta ou piada para ler NÃO contam.
+2. Acontece num momento em que o celular já está na mão (festa, presente, chegada, primeira vez).
+3. Tem plateia ou alguém reagindo, e a reação entra no vídeo.
+4. Faz quem vê perguntar "como fizeram isso?".
+5. Quem posta ganha status (bom gosto, a festa que deu, o presente que escolheu).
+6. O truque é do produto ou da embalagem que o entrega, e é original (nada de personagem ou marca com dono).
 
 Entregue 3 ideias. Para cada uma:
 1. O truque, em uma frase.
-2. A cena de revelação, quadro a quadro, em 10 s.
-3. Por que alguém sem relação com o negócio repostaria.
-4. Custo do truque por unidade e como testar com 10 clientes em uma semana.
-5. A métrica do teste: quantos vídeos os clientes postaram sozinhos.
-6. Riscos: direitos autorais, segurança, higiene, expectativa.
-7. Legenda e hashtag que o cliente poderia usar.
+2. A cena, quadro a quadro, em até 10 s, vertical.
+3. Os 6 critérios, um por linha, dizendo como a ideia passa em cada um.
+4. Como funciona por dentro (mecanismo, materiais) e custo por unidade.
+5. Como testar com 10 clientes em uma semana, e a métrica: quantos vídeos eles postaram sozinhos.
+6. Riscos: segurança, higiene, direitos, a cena falhar na hora.
 
-Regras: não prometa viralização nem invente números de alcance. Se a ideia já existe no mercado, diga. Priorize a que custa menos para testar.</pre>
+Regras: o "uau" vem antes do custo; só depois de descartar o que não impressiona, escolha a mais barata de testar. Seja honesto: se uma ideia é só "fofa", diga e troque. Se já existe no mercado, diga. Não prometa viralização nem invente números de alcance.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Quer só entender, sem testar?</h3><p class="mut">Leia os <a href="#jeitos">3 exemplos</a> acima. As respostas completas da IA, com as três ideias de cada negócio, estão <a href="https://github.com/inematds/ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">nesta pasta do projeto</a>.</p></div>
 <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há programa para instalar: o método é texto. Ele está no repositório (a pasta pública do projeto no GitHub, um site de projetos abertos) <a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">github.com/inematds/ideia-compartilhavel</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Não. O método completo, com os 5 elementos, as 5 perguntas e os limites, está na <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">página do método</a>, e o resumo do projeto na <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/README.md" target="_blank" rel="noopener">página inicial do repositório</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Não. O método completo, com os 6 critérios, o teste do "uau" e os limites, está na <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">página do método</a>, e o resumo do projeto na <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/README.md" target="_blank" rel="noopener">página inicial do repositório</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -628,15 +645,16 @@ Regras: não prometa viralização nem invente números de alcance. Se a ideia j
 <div class="faq">
 <details><summary>Preciso programar?</summary><p>Não. Você copia o pedido, troca os colchetes pelo seu negócio e cola na IA. Nada para instalar.</p></details>
 <details><summary>Qual IA eu uso?</summary><p>Qualquer IA de conversa por texto, como o Claude ou o ChatGPT. O pedido é só texto. Os exemplos 2 e 3 foram escritos pelo GPT 6.3 Astra, uma IA da OpenAI (a dona do ChatGPT), sem nenhuma configuração especial.</p></details>
-<details><summary>Custa alguma coisa?</summary><p>O método é grátis. O custo é o do truque que você escolher testar: nos exemplos inventados, a IA estimou R$ 5 (marcador da livraria) e R$ 8 (ficha da oficina) para 10 clientes. Confira os preços na sua cidade.</p></details>
+<details><summary>Custa alguma coisa?</summary><p>O método é grátis. O custo é o do truque que você escolher testar: nos exemplos inventados, a IA estimou R$ 9,50 a mais por presente (caixa-girassol) e cerca de R$ 95 no protótipo das asas, que serve a várias festas. Confira os preços na sua cidade.</p></details>
 <details><summary>E se a IA sugerir algo que já existe?</summary><p>O pedido manda ela avisar. Ideia conhecida pode funcionar no seu bairro, com o seu cliente; é para isso que serve o teste com 10.</p></details>
+<details><summary>E se no meu negócio ninguém está filmando?</summary><p>Talvez não exista cena natural, e isso também é resposta. Procure o momento em que o seu cliente já filma (a festa, o presente, a inauguração) e leve o produto até ele.</p></details>
 <details><summary>Posso pedir para o cliente postar?</summary><p>Durante a semana de teste, não, nem dar desconto em troca do post. Se você pedir, mede o seu pedido, não a força da cena. Depois do teste, fique à vontade.</p></details>
-<details><summary>Quantos vídeos é um bom resultado?</summary><p>Não há número oficial. Nos exemplos, a IA sugeriu 3 em 10 como critério para decidir se continua, não como previsão. Dez clientes dão um primeiro sinal, não uma prova.</p></details>
+<details><summary>Quantos vídeos é um bom resultado?</summary><p>Não há número oficial. Nos exemplos, a IA sugeriu 4 em 10 como sinal para avançar, não como previsão. Dez clientes dão um primeiro sinal, não uma prova.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
-<h2>Que momento da sua entrega o seu cliente filmaria hoje?</h2>
+<h2>Em que momento o seu cliente já está filmando?</h2>
 <p>O método Ideia compartilhável é grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar o pedido</a></div>
 <p class="tresv"><a href="https://github.com/inematds/ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">O método completo</a><a href="https://github.com/inematds/ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">Os 3 exemplos</a><a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">O projeto no GitHub</a></p>

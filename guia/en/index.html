@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shareable Idea — the delivery your customer wants to film</title>
-<meta name="description" content="Your product is good, but no one films the delivery. Tell a creative AI about your business and get an idea for a delivery your customer will want to film and share.">
-<meta property="og:title" content="Shareable Idea: the delivery your customer wants to film">
-<meta property="og:description" content="A creative AI turns your product into a moment people want to share. Free at inema.club.">
+<title>Shareable Idea — a delivery your customer will want to film</title>
+<meta name="description" content="Your product is great, but nobody films the delivery. Describe your business to a creative AI. It’ll give you an idea for a trick that transforms the product on camera while your customer is already filming.">
+<meta property="og:title" content="Shareable Idea: a delivery your customer will want to film">
+<meta property="og:description" content="A creative AI turns your product into a moment worth sharing. Free at inema.club.">
 <meta property="og:image" content="https://inematds.github.io/ideia-compartilhavel/guia/assets/banner-en.jpg">
 <link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/ideia-compartilhavel/guia/">
 <link rel="alternate" hreflang="en" href="https://inematds.github.io/ideia-compartilhavel/guia/en/">
@@ -291,25 +291,27 @@
 .scan .linha{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;font-size:.74rem;line-height:1.3}
 .scan .linha li{border-top:3px solid var(--fill);padding-top:5px;color:var(--txt)}
 .scan .linha b{display:block;font-family:Sora,sans-serif}
-.cena-ficha .ficha{background:#fffbeb;color:#1a1a22;border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-.cena-ficha .f-cab{margin:0;font:800 .82rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px dashed #1a1a22;padding-bottom:6px}
-.cena-ficha .f-l{margin:8px 0;font-size:.82rem}
-.cena-ficha .f-aba-area{position:relative;min-height:74px}
-.cena-ficha .f-rev{margin:0;padding:12px;font:800 1rem/1.25 Sora,sans-serif;text-transform:uppercase;text-align:center;color:#991b1b}
-.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}.cena-ficha .f-aba span{transition:opacity .2s}
-.cena-ficha .f-aba.on{transform:scaleY(.1)}.cena-ficha .f-aba.on span{opacity:0}
-.cena-ficha .balao{margin:12px 0 0;display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 2px;padding:8px 12px;font-weight:600}
+.cena-asas .asa{position:absolute;left:50%;bottom:34px;width:104px;height:120px;background:radial-gradient(circle at 50% 45%,#fde68a,#f472b6 50%,#7c3aed);transform:scaleX(.06);transition:transform .7s ease-out,opacity .3s}
+.cena-asas .asa.e{margin-left:-108px;transform-origin:right center;border-radius:80% 10% 30% 70%}
+.cena-asas .asa.d{margin-left:4px;transform-origin:left center;border-radius:10% 80% 70% 30%}
+.cena-asas .asa.on{transform:scaleX(1)}
+.cena-asas .crianca{position:absolute;left:50%;bottom:34px;width:30px;height:50px;margin-left:-15px;border-radius:14px 14px 6px 6px;background:#60a5fa}
+.cena-asas .crianca::before{content:"";position:absolute;left:3px;top:-26px;width:24px;height:24px;border-radius:50%;background:#fcd9b6}
+.cena-asas .bolo{position:absolute;left:50%;bottom:16px;width:96px;height:30px;margin-left:-48px;border-radius:8px;background:linear-gradient(#fbcfe8 0 40%,#f9a8d4 40%)}
+.cena-asas .chama{position:absolute;left:50%;bottom:48px;width:8px;height:12px;margin-left:-4px;border-radius:50% 50% 40% 40%;background:#FACC15;opacity:1!important;transition:opacity .3s}
+.cena-asas .chama.on{opacity:0!important}
+.cena-flor .flor{position:absolute;left:50%;bottom:92px;width:0;height:0}
+.cena-flor .petala{position:absolute;left:-12px;bottom:0;width:24px;height:62px;border-radius:50% 50% 30% 30%;background:linear-gradient(#FACC15,#f59e0b);transform-origin:bottom center;transform:rotate(var(--r)) scaleY(.05);transition:transform .7s ease-out,opacity .3s}
+.cena-flor .petala.on{transform:rotate(var(--r)) scaleY(1)}
+.cena-flor .miolo{position:absolute;left:-20px;bottom:-20px;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle,#dc2626 0 35%,#7c2d12 36%)}
+.cena-flor .caixa{position:absolute;left:50%;bottom:66px;width:64px;height:52px;margin-left:-32px;border-radius:6px;background:#111;border:2px solid #FACC15;opacity:1!important;transition:opacity .4s}
+.cena-flor .caixa.on{opacity:0!important}
+.cena-flor .tampa{position:absolute;left:50%;bottom:118px;width:72px;height:14px;margin-left:-36px;border-radius:6px;background:#111;border:2px solid #FACC15;opacity:1!important;transition:transform .7s ease-in-out}
+.cena-flor .tampa.on{transform:translateY(-130px)}
+.cena-asas .flash,.cena-flor .flash{position:absolute;right:10px;top:10px;font:700 .75rem Sora,sans-serif;background:#ef4444;color:#fff;border-radius:999px;padding:.25em .7em}
+.cena-asas .reage,.cena-flor .reage{position:absolute;left:10px;top:10px;font:700 .8rem Sora,sans-serif;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.25em .7em}
 .scan .custo-l{margin:10px 0 0;font:600 .78rem Sora,sans-serif;color:var(--mut)}
-.cena-livro .mesa{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:stretch}
-.cena-livro .livro{border-radius:4px 10px 10px 4px;background:linear-gradient(90deg,#1e3a8a 0 14%,#2563eb 14%);min-height:150px;position:relative}
-.cena-livro .livro span{position:absolute;left:22px;right:10px;top:20px;height:6px;border-radius:3px;background:#FACC15;box-shadow:0 14px 0 #93c5fd}
-.cena-livro .marcador{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;min-height:150px}
-.cena-livro .m-fora{margin:0;font:800 1rem/1.3 Sora,sans-serif;transition:opacity .4s}
-.cena-livro .m-fora small{display:block;margin-top:6px;font:400 .82rem Inter,sans-serif;color:var(--mut)}
-.cena-livro .m-dentro{position:absolute;inset:12px;margin:0;display:grid;place-items:center;text-align:center;font:italic 700 1.05rem/1.35 Sora,sans-serif;color:var(--amb-t);background:var(--card);opacity:0!important;transition:opacity .5s}
-.cena-livro .m-dentro.on{opacity:1!important}
-.cena-livro .envia{margin:12px 0 0;font:700 .85rem Sora,sans-serif;color:#22c55e}
-@media (prefers-reduced-motion:reduce){.cena-torta .tampa,.cena-torta .saia,.cena-ficha .f-aba,.cena-livro .m-dentro{transition:none}}
+@media (prefers-reduced-motion:reduce){.cena-torta .tampa,.cena-torta .saia,.cena-asas .asa,.cena-asas .chama,.cena-flor .petala,.cena-flor .caixa,.cena-flor .tampa{transition:none}}
 </style>
 </head>
 <body>
@@ -328,12 +330,12 @@
 <header class="hero" id="top"><div class="wrap">
 <div class="h-top">
 <h1>
-<span class="marcao"><span class="nm">Shareable Idea</span> <span class="esp">A method that gets customers to film the handoff</span></span><span class="vh">: </span>
-<span class="manchete"><span class="l">Your product is good.</span> <span class="l">No one films the handoff.</span> <span class="l"><em>The AI creates the scene.</em></span></span>
+<span class="marcao"><span class="nm">Shareable Idea</span> <span class="esp">A method that gets customers to film what they receive</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Your product is good.</span> <span class="l">No one films the reveal.</span> <span class="l"><em>The AI sets the scene.</em></span></span>
 </h1>
-<p class="lead">Happy customers come back, but they rarely film what they bought. A customer’s video can help your business reach new people without ads. Describe your product to a creative AI and get three ideas for the handoff. Each idea includes a 10-second scene, the cost, and a way to test it with 10 customers.</p>
+<p class="lead">Happy customers come back, but they rarely film what they buy. A customer’s video can help new people discover your business without ads. Describe your product to a creative AI and get three ways to make the product itself transform on camera. Each idea includes a scene, a cost, and a test with 10 customers.</p>
 </div>
-<figure class="f2"><img alt="Shareable Idea banner: A customer films the handoff" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
+<figure class="f2"><img alt="Shareable Idea banner: a customer films what they receive" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copy the prompt and get started</a>
@@ -341,28 +343,30 @@
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>It’s free. Just paste the text into the AI chat you already use, like Claude or ChatGPT.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No coding needed. Copy the prompt and fill in 5 lines about your business.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 ready-to-use examples: a bakery, an auto repair shop, and a bookstore.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No coding required. Copy the prompt and fill in 4 lines about your business.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 ready-to-use examples: a bakery, a kids’ party, and a flower shop.</span></li>
 </ul>
 </div>
-<figure class="f1"><img alt="A customer holds a phone and films a box being opened on a store counter" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+<figure class="f1"><img alt="A customer holds up a phone to film a box being opened on a store counter" height="733" src="../assets/hero.jpg" width="1100"/></figure>
 </div></header>
 
 <main>
+
+
 
 <section id="resumo"><div class="wrap"><div class="col">
 <p class="kicker">In one sentence</p>
 <p class="frase"><strong>You want your customer to pull out their phone and show your product to their friends.</strong> This free method gives you three things:</p>
 <ul class="tres-j">
-<li><b>the 5 elements</b> that turn a delivery into a moment worth filming: an undamaged product, a trick, a short scene, a reason to record, and reach without ads;</li>
-<li><b>the master prompt</b>, which you paste into a creative AI to get three tricks for your business;</li>
-<li><b>the one-week test</b> with 10 customers to see how many post the video on their own.</li>
+<li><b>the 6 criteria</b> for a scene that makes people take notice: your product changes in seconds, the phone is already recording, someone reacts, people ask "how did they do that?", the person who posts it feels proud to share it, and the trick is your own;</li>
+<li><b>the master prompt</b>, which you paste into a creative AI to get three tricks that meet all 6 criteria;</li>
+<li><b>the one-week test</b> with 10 customers, which counts how many post the video on their own.</li>
 </ul>
-<p class="mut">Going viral is never guaranteed. The method makes it more likely that someone will record a video. The test shows whether it happened at your business.</p>
+<p class="mut">Notes, messages, and written jokes don’t count. They don’t wow anyone, and the first version of this method got that wrong. There’s no guarantee you’ll go viral. The method makes it more likely that someone will record a video. The test shows whether that happens at your business.</p>
 <h2 style="margin-top:44px">What is a "creative AI"?</h2>
-<p class="sub">It's an AI you chat with by typing. The technical term is LLM. You can use a tool like Claude or ChatGPT to come up with ideas. Open the website or app and use the monthly subscription you already pay for or the free plan. The prompt was only tested on a paid plan. Just paste in the prompt and you're ready to go.</p>
+<p class="sub">It’s an AI you can chat with by typing, like Claude or ChatGPT. The technical term is LLM. You use it to come up with ideas. Open the website or app and use your existing monthly subscription or the free plan. The prompt hasn’t been tested on the free plan. Just paste the prompt and you’re ready to go.</p>
 
-<p class="analogia"><b>Like in everyday life:</b> it's like inviting a marketing pro out for coffee. You tell them what you sell and who buys it. They give you three ideas. You decide which one to test and how much to spend.</p>
+<p class="analogia"><b>Like in everyday life:</b> it’s like inviting someone who works in advertising to coffee. You tell them what you sell and who buys it. They give you three ideas. You decide which one to test and how much to spend.</p>
 </div></div></section>
 
 
@@ -371,25 +375,25 @@
 <p class="kicker">Who it is for</p>
 <h2>It’s for you if…</h2>
 <div class="publicos">
-<article class="pub"><img alt="Bakery owner handing over a cake box at the counter" class="quem-img" height="507" loading="lazy" src="../assets/quem-comida.jpg" width="760"/>
+<article class="pub"><img alt="Bakery owner handing a boxed pie to a customer at the counter" class="quem-img" height="507" loading="lazy" src="../assets/quem-comida.jpg" width="760"/>
 <h3>You sell food or sweets</h3>
-<p>Maybe you run a bakery, coffee shop, or sandwich shop. Customers love what you sell, but the handoff feels like anywhere else. Box it, bag it, say goodbye.</p>
-<p class="usa"><b>Use:</b> the prompt and the cake example</p></article>
-<article class="pub"><img alt="Mechanic handing a car key to a customer at the repair shop counter" class="quem-img" height="507" loading="lazy" src="../assets/quem-servico.jpg" width="760"/>
-<h3>You provide a service</h3>
-<p>Maybe you run an auto shop, hair salon, pet grooming shop, or repair business. Once the job is done, it’s the same routine. Your customers pay, pick up their keys or their pet, or step out of the salon chair and head home.</p>
-<p class="usa"><b>Use:</b> the prompt and the auto shop example</p></article>
-<article class="pub"><img alt="Bookstore owner wrapping a book at the checkout counter" class="quem-img" height="507" loading="lazy" src="../assets/quem-loja.jpg" width="760"/>
-<h3>You own a small shop</h3>
-<p>Maybe you run a bookstore, gift shop, or stationery store. You have no advertising budget, and you want customers to tell others about you without being asked.</p>
-<p class="usa"><b>Use:</b> the prompt and the bookstore example</p></article>
+<p>You run a bakery, café, or snack shop. Customers love what you make, but pickup feels the same as everywhere else: a box, a bag, and goodbye.</p>
+<p class="usa"><b>Use:</b> the prompt and the pie example</p></article>
+<article class="pub"><img alt="Kids’ party decorator smiling next to the cake table" class="quem-img" height="507" loading="lazy" src="../assets/quem-festa.jpg" width="760"/>
+<h3>You work on parties</h3>
+<p>You cater, decorate, run a venue, or entertain guests. Everyone pulls out their phones for “Happy Birthday,” but your cake table looks like everyone else’s.</p>
+<p class="usa"><b>Use:</b> the prompt and the wings example</p></article>
+<article class="pub"><img alt="Florist at the counter holding a round black gift box with a gold bow" class="quem-img" height="507" loading="lazy" src="../assets/quem-presente.jpg" width="760"/>
+<h3>You sell gifts</h3>
+<p>You sell flowers, gift baskets, or gift boxes. People want to see the look on someone’s face when they open a gift, and they almost always film it.</p>
+<p class="usa"><b>Use:</b> the prompt and the sunflower box example</p></article>
 </div>
 </div></section>
 
 
 
 <section id="passos"><div class="wrap">
-<figure class="largo topo-sec"><img alt="Banner showing the steps: describe your business, let the AI come up with 3 tricks, plan a 10-second scene, ask 5 questions, test with 10 customers, and count the videos" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
+<figure class="largo topo-sec"><img alt="Banner showing the method: describe your business, let the AI suggest 3 tricks, show the product transform, check the 6 criteria, test with 10 customers, and count the videos" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
 <hr class="risco"/>
 <p class="kicker">How it works</p>
 <h2>From your product to a test with 10 customers in 4 steps</h2>
@@ -397,23 +401,23 @@
 <div class="passos">
 <article class="passo">
 <header><span class="n">1</span><h3>You describe your business</h3></header>
-<div class="quem"><span class="tag">You</span><p>Copy the prompt and fill in 5 lines: what you sell, who buys it and when, your price and profit margin, what limits the trick (budget, space, health regulations, or staffing), and where your customers already share things.</p></div>
-<p class="porque"><span>Why</span> A good idea fits your customers and your budget. Without those details, the AI will suggest something generic or expensive.</p>
+<div class="quem"><span class="tag">You</span><p>Copy the prompt and fill in 4 lines: what you sell, who buys it and why, the price, and what limits the trick (budget, space, health regulations, staffing).</p></div>
+<p class="porque"><span>Why</span> A good idea fits your customers and your budget. Without those details, the AI suggests ideas that are generic or expensive.</p>
 </article>
 <article class="passo">
 <header><span class="n">2</span><h3>The AI suggests three tricks</h3></header>
-<div class="quem"><span class="tag ia">The AI</span><p>For each trick, the AI sums up the idea in one sentence and breaks down the 10-second scene shot by shot. It explains why someone who isn’t a customer would repost it, gives the cost per unit, outlines a test with 10 customers, lists the risks, and suggests a caption a customer could use.</p></div>
-<p class="porque"><span>Why</span> Seeing three options side by side helps you pick the cheapest one to test. The prompt also asks the AI to tell you if the idea already exists.</p>
+<div class="quem"><span class="tag ia">The AI</span><p>For each trick, the AI sums up the idea in one sentence and shows what happens shot by shot in 10 seconds or less. It explains how the trick meets each of the 6 criteria, how it works, what it costs, how to test it with 10 customers, and what could go wrong.</p></div>
+<p class="porque"><span>Why</span> The prompt tells the AI to toss out ideas that are just "cute" before looking at cost. It also tells the AI to flag ideas that already exist.</p>
 </article>
 <article class="passo">
-<header><span class="n">3</span><h3>You go through the 5 questions</h3></header>
-<div class="quem"><span class="tag">You</span><p>Does the product stay the same? Does the scene fit in 10 seconds, and can people understand it without a caption? Would someone who isn’t a customer repost it? Can you afford to test it with 10 customers? Is the trick your own, or does it use someone else’s character or brand?</p></div>
-<p class="porque"><span>Why</span> This helps you rule out expensive, risky, or borrowed ideas before you spend a dime.</p>
+<header><span class="n">3</span><h3>You check the 6 criteria</h3></header>
+<div class="quem"><span class="tag">You</span><p>Does the product transform in 3 seconds or less without anyone having to read anything? Does it happen after the phone starts recording? Does someone react? Does it make people ask, "How did they do that?" Does it make the person who posts it look good? Is the trick part of your product, and is it original to you? One last test: Would a stranger scrolling with the sound off stop and say "wow"?</p></div>
+<p class="porque"><span>Why</span> You can drop ideas that are dull, unsafe, or borrowed before you spend a dime. Then pick the cheapest one that passes.</p>
 </article>
 <article class="passo">
 <header><span class="n">4</span><h3>You test for a week and count the videos</h3></header>
-<div class="quem"><span class="tag">You</span><p>Try the trick with 10 customers without asking them to post or offering a discount for posting. At the end of the week, count how many posted a video on their own.</p></div>
-<p class="porque"><span>Why</span> That’s the only number that tells you if the scene works with your customers. Asking them to post measures how many people do it because you asked.</p>
+<div class="quem"><span class="tag">You</span><p>Give 10 customers the chance to experience the trick. Let them decide on their own whether to post, without offering a discount for it. At the end of the week, count how many posted a video on their own.</p></div>
+<p class="porque"><span>Why</span> That count tells you whether the scene works with your customers. Asking them to post only tells you how many will do it when asked.</p>
 </article>
 </div>
 </div></section>
@@ -422,8 +426,8 @@
 
 <section id="jeitos"><div class="wrap">
 <p class="kicker">The 3 examples</p>
-<h2>One recipe for three businesses</h2>
-<p class="sub">Example 1 looks at a story making the rounds on social media. Examples 2 and 3 are made up. A creative AI, GPT 6.3 Astra from OpenAI, the maker of ChatGPT, came up with the ideas using the master prompt. The AI estimated the costs, so check prices in your area.</p>
+<h2>The product transforms while phones are already recording</h2>
+<p class="sub">Example 1 looks at a story making the rounds on social media. Examples 2 and 3 feature fictional businesses. A creative AI, GPT-6.3 Astra from OpenAI, the company behind ChatGPT, came up with the ideas from the master prompt. The AI estimated the costs and suggested how each idea could work. A prototype would help check both.</p>
 <div class="jeitos-l">
 <article class="jeito-l">
 <div class="scan cena-torta" data-cena="4" data-ms="900"><div class="ctl"><span>The cake reveal in 10 s</span><button data-btn="" type="button">Pause</button></div>
@@ -437,123 +441,130 @@
 <ol class="linha">
 <li data-at="0"><b>0–2 s</b> the cake is covered</li>
 <li data-at="1"><b>2–5 s</b> the cover lifts</li>
-<li data-at="2"><b>5–8 s</b> the frosting skirt falls into place</li>
-<li data-at="3"><b>8–10 s</b> guests record the reveal</li>
+<li data-at="2"><b>5–8 s</b> the frosting dress drops</li>
+<li data-at="3"><b>8–10 s</b> guests film the reveal</li>
 </ol>
 </div>
 <div class="jl-txt">
 <p class="num">Example 1 · bakery</p>
-<h3>The doll cake with a princess reveal</h3>
-<p class="bom">A simple trick turns an ordinary cake into a big reveal.</p>
-<p>The cake comes with a doll on top, hidden under a plastic cover. Lift the cover and a frosting skirt falls around the doll, turning her into a princess. It’s ideal for a kid’s birthday party, where the reveal matters as much as the taste.</p>
-<p class="analogia"><b>Why someone would repost it:</b> the child’s surprise and the gift giver’s pride. The story says customers record the reveal and the bakery reaches new people without ads. It gives no numbers.</p>
-<ul class="chips"><li>cost: the story gives no figure</li><li>⚠ famous characters may be protected</li><li>⚠ small parts around children</li></ul>
+<h3>The doll cake that turns into a princess</h3>
+<p class="bom">A simple trick turns an ordinary cake into a show.</p>
+<p>The cake comes with a doll on top under a plastic cover. Lift the cover and a frosting skirt drops around the doll, turning her into a princess. It’s a natural fit for a kid’s birthday party, where the reveal matters as much as the taste.</p>
+<p class="analogia"><b>Why it wows people:</b> The cake transforms while everyone is singing “Happy Birthday” and already filming. The video catches the child’s reaction, and the host gets credit for the surprise. The story says the bakery reached new people without paying for ads. It gives no numbers.</p>
+<ul class="chips"><li>cost: the story gives no figure</li><li>⚠ recognizable characters may require a license</li><li>⚠ small parts around children</li></ul>
 </div>
 </article>
 <article class="jeito-l">
-<div class="scan cena-ficha" data-cena="4" data-ms="900"><div class="ctl"><span>The auto shop card in 10 s</span><button data-btn="" type="button">Pause</button></div>
-<div class="ficha">
-<p class="f-cab">🔧 Bonus diagnosis · joke edition</p>
-<p class="f-l">Oil changed ✓ · Brakes ✓ · Tires ✓</p>
-<div class="f-aba-area">
-<p class="f-rev" data-at="2">Passenger who never chips in for gas</p>
-<div class="f-aba" data-at="1"><span>Lift the flap to find out</span></div>
+<div class="scan cena-asas" data-cena="4" data-ms="900"><div class="ctl"><span>The birthday wings in 10 s</span><button data-btn="" type="button">Pause</button></div>
+<div class="palco">
+<div class="asa e" data-at="2"></div>
+<div class="asa d" data-at="2"></div>
+<div class="crianca"></div>
+<div class="bolo"></div>
+<span class="chama" data-at="1"></span>
+<span class="flash" data-at="0">📱 recording</span>
+<span class="reage" data-at="3">👏 wow!</span>
 </div>
-</div>
-<p class="balao" data-at="3">"There’s no fixing this one."</p>
-<p class="custo-l" data-at="4">R$0.80 per card · R$8 for 10 customers (estimate)</p>
+<ol class="linha">
+<li data-at="0"><b>0–2 s</b> everyone films as they sing</li>
+<li data-at="1"><b>2–3 s</b> the child blows out the candle</li>
+<li data-at="2"><b>3–5 s</b> the wings unfold</li>
+<li data-at="3"><b>5–9 s</b> parents and guests react</li>
+</ol>
 </div>
 <div class="jl-txt">
-<p class="num">Example 2 · auto shop (made up)</p>
-<h3>The secret diagnosis</h3>
-<p class="bom">When you pick up your car, you get a joke card with a flap that hides the driver’s "problem."</p>
-<p>The shop does its usual work. At the counter, the mechanic hands you a card clearly marked as a joke, separate from the service report. You lift the flap and read the "problem": "passenger who never chips in for gas" or "family asking if you’re there yet." The AI also suggested a letter "written by the car" and a paper trophy.</p>
-<p class="analogia"><b>Why someone would repost it:</b> you already know who to send the joke to, that friend who always needs a ride. The video works as a meme even if you’ve never heard of the auto shop.</p>
-<ul class="chips"><li>test: 10 customers in 5 days</li><li>⚠ skip jokes about looks, age, or money</li><li>⚠ hand it out at the counter while the car is parked</li></ul>
+<p class="num">Example 2 · kids’ party venue (fictional)</p>
+<h3>The birthday kid gets wings</h3>
+<p class="bom">Two giant wings unfold behind the birthday kid as they blow out the candle.</p>
+<p>Two closed flower buds decorate the backdrop behind the cake table. When the child blows out the candle, a staff member hidden behind the backdrop pulls a lever. The buds unfold into wings made of pleated fabric and lightweight rods, about 1.60 m from tip to tip. Everyone is already filming “Happy Birthday.” The AI also suggested a short giraffe whose neck extends nearly a yard, carrying the party favors up with it.</p>
+<p class="analogia"><b>Why it wows people:</b> The child looks like they just got superpowers at their own party. Guests wonder how wings that big fit inside two flowers. The parents share the clip because they threw the best-looking party in the neighborhood.</p>
+<ul class="chips"><li>prototype: about R$95 (AI estimate)</li><li>⚠ secure the wings to the backdrop, away from the child’s face</li><li>⚠ rehearse in case one wing opens before the other</li></ul>
 </div>
 </article>
 <article class="jeito-l">
-<div class="scan cena-livro" data-cena="4" data-ms="900"><div class="ctl"><span>The bookstore bookmark in 10 s</span><button data-btn="" type="button">Pause</button></div>
-<div class="mesa">
-<div class="livro"><span></span></div>
-<div class="marcador">
-<p class="m-fora" data-at="0">Think you picked this book?<small>Open this to find out why it picked you.</small></p>
-<p class="m-dentro" data-at="2">"You needed an excuse to slow down."</p>
+<div class="scan cena-flor" data-cena="4" data-ms="900"><div class="ctl"><span>The sunflower box in 8 s</span><button data-btn="" type="button">Pause</button></div>
+<div class="palco">
+<div class="flor"><i class="petala" style="--r:0deg" data-at="2"></i><i class="petala" style="--r:30deg" data-at="2"></i><i class="petala" style="--r:60deg" data-at="2"></i><i class="petala" style="--r:90deg" data-at="2"></i><i class="petala" style="--r:120deg" data-at="2"></i><i class="petala" style="--r:150deg" data-at="2"></i><i class="petala" style="--r:180deg" data-at="2"></i><i class="petala" style="--r:210deg" data-at="2"></i><i class="petala" style="--r:240deg" data-at="2"></i><i class="petala" style="--r:270deg" data-at="2"></i><i class="petala" style="--r:300deg" data-at="2"></i><i class="petala" style="--r:330deg" data-at="2"></i><i class="miolo" data-at="2"></i></div>
+<div class="caixa" data-at="2"></div>
+<div class="tampa" data-at="1"></div>
+<span class="flash" data-at="0">📱 recording</span>
+<span class="reage" data-at="3">🙌 hands to face</span>
 </div>
-</div>
-<p class="envia" data-at="3">↗ sent to a friend</p>
-<p class="custo-l" data-at="4">R$0.50 per bookmark · R$5 for 10 customers (estimate)</p>
+<ol class="linha">
+<li data-at="0"><b>0–1 s</b> a black box with a bow</li>
+<li data-at="1"><b>1–2 s</b> the lid lifts</li>
+<li data-at="2"><b>2–4 s</b> the sides become petals</li>
+<li data-at="3"><b>4–8 s</b> the recipient reacts</li>
+</ol>
 </div>
 <div class="jl-txt">
-<p class="num">Example 3 · neighborhood bookstore (made up)</p>
-<h3>The book picked you</h3>
-<p class="bom">At checkout, you get a folded bookmark with a message that "explains" why this book found you now.</p>
-<p>On the outside, it asks, "Think you picked this book?" Inside is one of dozens of messages written by the bookstore, like "Maybe this is the start of your next chapter." You open it and read it on camera. The AI pointed out that the idea is a lot like a fortune cookie. The twist is that the book "answers" you.</p>
-<p class="analogia"><b>Why someone would repost it:</b> the message makes a good hint or a bit of advice for a friend going through the same thing.</p>
-<ul class="chips"><li>test: 10 customers in one week</li><li>⚠ write your own messages and skip quotes from famous authors</li><li>⚠ make it clear it’s just for fun</li></ul>
+<p class="num">Example 3 · flower and gift shop (fictional)</p>
+<h3>The box that turns into a sunflower</h3>
+<p class="bom">Lift the lid and a 24 cm black box unfolds into a 60 cm yellow sunflower.</p>
+<p>The gift arrives in a round black box with a gold bow. The lid holds the sides in place. When the recipient lifts it, the sides fall outward under their own weight. They become the petals of a sunflower about 60 cm across, with fresh flowers in the center. The box is black outside and yellow inside, so its size, shape, and color change all at once. Boxes that open into petals already exist. Here, the whole box becomes one flower. The AI also suggested a bouquet that releases a cascade of flowers nearly a yard long and a chocolate box that raises a three-tiered garden when you pull out the drawer.</p>
+<p class="analogia"><b>Why it wows people:</b> The recipient puts their hands to their face in front of everyone, and the person who gave the gift looks like they nailed it. “How did that fit in the box?” gets people commenting.</p>
+<ul class="chips"><li>R$9.50 extra per gift (AI estimate)</li><li>⚠ use a band to keep the box closed in transit</li><li>⚠ leave room on the table for the petals</li></ul>
 </div>
 </article>
 </div>
 <div class="tabela-wrap">
 <table class="tabela">
-<thead><tr><th></th><th>Princess cake</th><th>Secret diagnosis</th><th>The book picked you</th></tr></thead>
+<thead><tr><th></th><th>Princess cake</th><th>Birthday wings</th><th>Sunflower box</th></tr></thead>
 <tbody>
-<tr><th>Business</th><td>bakery (real case)</td><td>auto shop (made up)</td><td>bookstore (made up)</td></tr>
-<tr><th>The trick</th><td>the cover lifts and the frosting skirt falls into place</td><td>the card’s flap reveals the driver’s "problem"</td><td>the bookmark opens to reveal the message</td></tr>
-<tr><th>Cost per item</th><td>unreported</td><td>R$0.80 (AI estimate)</td><td>R$0.50 (AI estimate)</td></tr>
-<tr><th>Why record it</th><td>the surprise of opening a gift</td><td>a joke you know who to send to</td><td>a message that feels personal</td></tr>
-<tr><th>Main risk</th><td>protected character and small parts</td><td>a joke that embarrasses the customer</td><td>someone takes the message as a real prediction</td></tr>
+<tr><th>Business</th><td>bakery (real case)</td><td>kids’ party venue (fictional)</td><td>flower shop (fictional)</td></tr>
+<tr><th>What transforms</th><td>the cover comes off and the frosting dress drops</td><td>two flower buds become giant wings</td><td>the black box becomes a yellow sunflower</td></tr>
+<tr><th>Why phones are already recording</th><td>everyone is singing “Happy Birthday”</td><td>everyone is singing “Happy Birthday”</td><td>someone is opening a gift</td></tr>
+<tr><th>Cost</th><td>no figure given</td><td>about R$95 for a prototype that can be used at several parties (AI estimate)</td><td>R$9.50 extra per gift (AI estimate)</td></tr>
+<tr><th>Main risk</th><td>character licensing and small parts</td><td>moving parts near a child</td><td>the box opens in transit or gets stuck during the reveal</td></tr>
 </tbody>
 </table>
 </div>
 </div></section>
-
-
 
 <section id="importantes"><div class="wrap">
 <p class="kicker">Important questions</p>
 <h2>Two questions before you test</h2>
 <div class="questao">
 <h3 class="q-tit"><span>1</span>Will this go viral?</h3>
-<p class="sub">Nobody can guarantee that. The method makes customers more likely to film by giving them a scene ready to record and a reason to share it. How many people see the post depends on a lot of things you can’t control.</p>
+<p class="sub">Nobody can guarantee that. The method makes customers more likely to film because it gives them a moment worth recording and a reason to share it. How many people see it depends on a lot of things outside your control.</p>
 <div class="duas">
 <div class="bloco">
 <h3>What the method does</h3>
 <ul class="lista sim">
-<li><div><strong>Gives you a short scene that’s easy to film</strong><span>the reveal fits in 10 seconds on a phone screen.</span></div></li>
-<li><div><strong>Gives you a low-cost way to measure results</strong><span>try it with 10 customers over one week and count how many post on their own.</span></div></li>
+<li><div><strong>Creates a moment that wows</strong><span>The product transforms in seconds, while the phone is already recording.</span></div></li>
+<li><div><strong>Gives you a low-cost way to measure results</strong><span>Try it with 10 customers for a week. Count how many post on their own.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
 <h3>What it can’t do</h3>
 <ul class="lista">
-<li><div><strong>Guarantee a view count</strong><span>even the cake example doesn’t say how many people saw it.</span></div></li>
-<li><div><strong>Fix a bad product</strong><span>the trick makes the product more fun to receive. The product itself is what brings customers back.</span></div></li>
+<li><div><strong>Guarantee a view count</strong><span>Even the pie example gives no numbers on how many people saw it.</span></div></li>
+<li><div><strong>Fix a bad product</strong><span>The trick makes the handoff more fun. The product itself is what brings customers back.</span></div></li>
 </ul>
 </div>
 </div>
-<p class="analogia"><b>Like in everyday life:</b> it’s like planting a good seed in a garden bed you’ve prepared. You can’t control the rain, but you give the seed a much better chance of growing. In a week, you can see if it sprouted.</p>
+<p class="analogia"><b>Like in everyday life:</b> It’s like planting a good seed in a prepared garden bed. You can’t control the rain, but you give the seed a much better chance of growing. In a week, you can see if it sprouted.</p>
 </div>
 <div class="questao">
 <h3 class="q-tit"><span>2</span>Can I use a famous character or copy someone’s idea?</h3>
-<p class="sub">Well-known characters and brands belong to someone. Using them without a license on a product you sell can get you into trouble. You can borrow the idea for a trick, like a flap or a cover that lifts. You need permission to use the character’s design.</p>
+<p class="sub">Well-known characters and brands have owners. Using them without a license in a product you sell can get you into trouble. You’re free to use the basic idea for a trick, like a cover that lifts or a box that opens. The character’s design is protected.</p>
 <div class="duas">
 <div class="bloco">
-<h3>What to watch out for</h3>
+<h3>Watch out for</h3>
 <ul class="lista">
-<li><div><strong>Cartoon or movie characters</strong><span>the dolls in the cake example look like well-known characters.</span></div></li>
-<li><div><strong>Food, fire, and small parts</strong><span>check local food safety rules for tricks involving food. Keep small parts away from young children.</span></div></li>
+<li><div><strong>Cartoon or movie characters</strong><span>The dolls in the pie example look like well-known characters.</span></div></li>
+<li><div><strong>Food, fire, and small parts</strong><span>Follow food safety rules for tricks involving food. Check that small parts and mechanisms are safe around kids.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
 <h3>What to do</h3>
 <ul class="lista sim">
-<li><div><strong>Use your own characters and wording</strong><span>or use ones you’ve licensed. The main prompt asks about this during the test.</span></div></li>
-<li><div><strong>Check that it’s safe before customers try it</strong><span>and make it clear when it’s a joke so nobody gets scared.</span></div></li>
+<li><div><strong>Use your own characters and text</strong><span>Licensed characters and text work too. The master prompt already requires this in criterion 6.</span></div></li>
+<li><div><strong>Check safety before trying it with customers</strong><span>Make it clear when you’re playing a trick so nobody gets scared.</span></div></li>
 </ul>
 </div>
 </div>
-<p class="analogia"><b>Like in everyday life:</b> anyone can make a chocolate cake. You need permission to use a famous bakery’s logo.</p>
+<p class="analogia"><b>Like in everyday life:</b> Anyone can use a chocolate cake recipe. The famous bakery’s logo belongs to the bakery.</p>
 </div>
 </div></section>
 
@@ -561,23 +572,23 @@
 
 <section id="precisa"><div class="wrap">
 <p class="kicker">Before you start</p>
-<h2>What you’ll need and what the method can’t promise</h2>
-<p class="sub"><strong>You can do it all on your phone.</strong> Send the prompt as text and get the AI’s reply in the same app.</p>
+<h2>What you need and what the method doesn’t promise</h2>
+<p class="sub"><strong>You can do it all on your phone.</strong> Send the prompt as text and the AI replies in the same app.</p>
 <div class="duas">
 <div class="bloco">
-<h3>What you’ll need</h3>
+<h3>What you need</h3>
 <ul class="lista sim">
-<li><div><strong>An AI chatbot.</strong><span>Use Claude, ChatGPT, or another AI chatbot on its website or in its app. The prompt is just text. Examples 2 and 3 were created on a paid OpenAI plan on December 15, 2026. The prompt hasn’t been tested on the free plan.</span></div></li>
-<li><div><strong>Time to think about your customer.</strong><span>Set aside time to fill in the 5 lines and read through the three ideas.</span></div></li>
-<li><div><strong>A small budget for the test.</strong><span>In the fictional examples, the AI estimated R$5 to R$60 for 10 customers. Check prices in your area.</span></div></li>
+<li><div><strong>An AI chatbot.</strong><span>Use Claude, ChatGPT, or another chatbot on its website or app. The prompt is just text. Examples 2 and 3 were created using a paid OpenAI plan on December 16, 2026. The prompt hasn’t been tested on the free plan.</span></div></li>
+<li><div><strong>Time to think about your customer.</strong><span>Fill in the 4 lines and take your time reading the three ideas.</span></div></li>
+<li><div><strong>A small budget for the test.</strong><span>In the fictional examples, the AI estimated an extra R$9.50 per gift and about R$95 for a prototype of the wings that could be reused at several parties. Get a quote in your area.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
-<h3>What the method can’t promise</h3>
+<h3>What the method doesn’t promise</h3>
 <ul class="lista">
-<li><div><strong>Going viral.</strong><span>The method makes it more likely that someone will record a video. The test shows whether anyone did.</span></div></li>
-<li><div><strong>A brand-new idea.</strong><span>The prompt asks the AI to tell you if an idea is already on the market.</span></div></li>
-<li><div><strong>Exact numbers.</strong><span>The AI estimated the costs and targets for fictional businesses.</span></div></li>
+<li><div><strong>Going viral.</strong><span>The method makes it more likely that someone will film it. The test shows whether anyone did.</span></div></li>
+<li><div><strong>A brand-new idea.</strong><span>The prompt asks the AI to tell you if the idea is already on the market.</span></div></li>
+<li><div><strong>Exact numbers.</strong><span>The costs and goals in the examples are AI estimates for fictional businesses.</span></div></li>
 </ul>
 </div>
 </div>
@@ -587,45 +598,51 @@
 
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">In practice</p>
-<h2>To get started, paste this prompt into your AI</h2>
+<h2>To get started, paste this prompt into your AI chat</h2>
 <ol class="tres">
 <li><p>Open the AI chat you already use, like Claude or ChatGPT.</p></li>
 <li><p>Copy the prompt below and fill in the brackets with details about your business.</p></li>
-<li><p>Read the three ideas, run them through the 5 questions, and pick the cheapest one to test.</p></li>
-<li><p>Try the trick with 10 customers over one week and count how many posted on their own.</p></li>
+<li><p>Read all three ideas and check them against the 6 criteria. Pick the cheapest one to test among those that pass.</p></li>
+<li><p>Try the product trick with 10 customers over one week. Count how many post without being asked.</p></li>
 </ol>
 <div class="pedido">
 <div class="pedido-barra">
-<p>Fill in the [brackets]. You can leave the rest as is.</p>
+<p>Just replace what’s inside the [brackets].</p>
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">You’re a creative product strategist. I’ll describe a business. Suggest a new way to make customers want to film and share their experience.
+<pre id="pedidoTxt">You’re a creative director. I want a product trick so surprising that people will film it and post it without me asking.
 
 Business and product: [what you sell, in 2 lines]
-Typical customer and buying occasion: [who buys and when]
-Approximate price and margin: [amounts]
-Constraints: [budget for the trick, health regulations, space, staffing]
-Where customers already share: [Instagram, TikTok, WhatsApp...]
+Typical customer and purchase occasion: [who buys it, what for, and when]
+Approximate price: [amount]
+Constraints: [budget, health regulations, space, staff]
 
-Use this method: keep the everyday product as it is + add a trick that turns handing it over into a reveal + keep the clip vertical and at most 10 seconds long + give customers a clear reason to film + reach people without ads.
+Example: A bakery sells a cake with a doll hidden under a cover. When you lift the cover, frosting falls around the doll like a skirt, turning her into a princess. It works because the product itself changes during the birthday song, when everyone is already filming and guests are there to react. The person who posts the video looks good for sharing it.
+
+Every idea must pass all 6 criteria. Drop any idea that misses even one:
+1. The product changes physically and visibly in 3 seconds or less. Viewers get it without sound or text. Notes, messages, labels, and jokes you have to read DO NOT count.
+2. It happens when people already have their phones out, like at a party, during a gift opening, when someone arrives, or when they try something for the first time.
+3. There’s a crowd or at least one person reacting, and the video captures the reaction.
+4. It makes viewers ask, “How did they do that?”
+5. It makes the person who posts look good for their taste, the party they threw, or the gift they picked.
+6. The trick is built into the product or its packaging, and it’s original. Avoid using characters or brands that belong to someone else.
 
 Give me 3 ideas. For each one:
-1. The trick in one sentence.
-2. The reveal, shot by shot, in 10 seconds.
-3. Why someone with no connection to the business would repost it.
-4. The cost of the trick per unit and how to test it with 10 customers in one week.
-5. What to count in the test: how many videos customers posted on their own.
-6. Risks: copyright, safety, hygiene, and customer expectations.
-7. A caption and hashtag the customer could use.
+1. Describe the trick in one sentence.
+2. Show the scene shot by shot for a vertical video of 10 seconds or less.
+3. List the 6 criteria, one per line, and explain how the idea meets each one.
+4. Explain how it works, what materials it needs, and how much it costs per unit.
+5. Explain how to test it with 10 customers in one week. Count how many videos they post without being asked.
+6. List the risks involving safety, hygiene, rights, and what could go wrong during the reveal.
 
-Rules: Don’t promise it will go viral or make up reach numbers. Say if the idea is already on the market. Prioritize the cheapest one to test.</pre>
+Judge the wow factor first. Drop any idea that doesn’t impress, then pick the cheapest one to test. Be honest. If an idea is just cute, say so and replace it. If it’s already on the market, say so. Don’t promise it will go viral or make up numbers about how many people it will reach.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Just want to see how it works?</h3><p class="mut">Read the <a href="#jeitos">3 examples</a> above. The full AI responses, with three ideas for each business, are in <a href="https://github.com/inematds/ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">this project folder</a> (in Portuguese).</p></div>
-<div class="bloco"><h3>Where can I download it?</h3><p class="mut">You can read the method right on GitHub, a site that hosts open projects. Find it in the repository, the project’s public folder, at <a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">github.com/inematds/ideia-compartilhavel</a>.</p></div>
-<div class="bloco"><h3>Is it technical?</h3><p class="mut">No. The <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">method page</a> (in Portuguese) covers all 5 elements, the 5 questions, and the limits. The <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/README.en.md" target="_blank" rel="noopener">repository home page</a> has a project summary.</p></div>
+<div class="bloco"><h3>Just want to see how it works?</h3><p class="mut">Read the <a href="#jeitos">3 examples</a> above. You’ll find the AI’s full responses, with all three ideas for each business, in <a href="https://github.com/inematds/ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">this project folder</a> (in Portuguese).</p></div>
+<div class="bloco"><h3>Where can I download it?</h3><p class="mut">You can read the method directly in the project’s public repository on GitHub, a site for sharing open projects. <a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">github.com/inematds/ideia-compartilhavel</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">You can use the method without technical skills. The <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">method page</a> (in Portuguese) covers all 6 criteria, the wow test, and the method’s limits. The <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/README.en.md" target="_blank" rel="noopener">repository home page</a> has a project summary.</p></div>
 </div>
 </div></div></section>
 
@@ -637,22 +654,23 @@ Rules: Don’t promise it will go viral or make up reach numbers. Say if the ide
 
 <section id="perguntas"><div class="wrap"><div class="col">
 <p class="kicker">Questions</p>
-<h2>Questions before you start</h2>
+<h2>Questions to ask before you start</h2>
 <div class="faq">
-<details><summary>Do I need to know how to code?</summary><p>No. Copy the prompt, replace the brackets and their contents with details about your business, and paste it into the AI chat. There’s nothing to install.</p></details>
-<details><summary>Which AI should I use?</summary><p>Any AI you can chat with by text, like Claude or ChatGPT. The prompt is plain text. GPT 6.3 Astra wrote examples 2 and 3 with no special setup. It’s an AI from OpenAI, the company behind ChatGPT.</p></details>
-<details><summary>Does it cost anything?</summary><p>The method is free. What you spend depends on the idea you test. In the made-up examples, the AI estimated costs for 10 customers at R$ 5 for the bookstore bookmark and R$ 8 for the repair shop card. Check prices in your area.</p></details>
-<details><summary>What if the AI suggests something that already exists?</summary><p>The prompt tells the AI to let you know. A familiar idea can still work for customers in your neighborhood. That’s why you test it with 10 customers.</p></details>
-<details><summary>Can I ask a customer to post?</summary><p>During the test week, skip requests to post and discounts in exchange for posts. The test measures how often customers share the moment on their own. After the test, feel free to ask.</p></details>
-<details><summary>How many videos count as a good result?</summary><p>There’s no official number. In the examples, the AI suggested using 3 out of 10 as the cutoff for deciding whether to keep going. It gave that number as a decision rule. With ten customers, you’ll get an early sense of how well the idea works.</p></details>
+<details><summary>Do I need to know how to code?</summary><p>No. Copy the prompt, fill in the brackets with your business details, and paste it into the AI chat. There’s nothing to install.</p></details>
+<details><summary>Which AI should I use?</summary><p>Any AI you can chat with by text, like Claude or ChatGPT. The prompt is plain text. Examples 2 and 3 were written by GPT 6.3 Astra, an AI from OpenAI, the company behind ChatGPT. No special setup was needed.</p></details>
+<details><summary>Does it cost anything?</summary><p>The method is free. What you spend depends on the idea you test. In the made-up examples, the AI estimated an extra R$9.50 per gift for the sunflower box and about R$95 for a prototype pair of wings you could reuse at several parties. Check prices in your area.</p></details>
+<details><summary>What if the AI suggests something that already exists?</summary><p>The prompt tells the AI to let you know. A familiar idea can still work for customers in your neighborhood. That’s what the test with 10 customers is for.</p></details>
+<details><summary>What if nobody films anything at my business?</summary><p>There may be nothing there that customers naturally want to film. That’s an answer, too. Think of a moment they already film, like a party, a gift opening, or a grand opening. Bring your product into that moment.</p></details>
+<details><summary>Can I ask a customer to post?</summary><p>During the test week, don’t ask customers to post or offer a discount in exchange for a post. Asking makes it hard to tell whether customers would post on their own. After the test, feel free to ask.</p></details>
+<details><summary>How many videos count as a good result?</summary><p>There’s no official number. In the examples, the AI suggested using 4 out of 10 as a sign to keep going. That’s a target for the test. Testing with ten customers gives you an early clue.</p></details>
 </div>
 </div></div></section>
 
 
 
 <section class="fecho"><div class="wrap">
-<h2>What moment in your service would your customer film today?</h2>
-<p>The Shareable Idea method is available free online at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p>
+<h2>When is your customer already filming?</h2>
+<p>The Shareable Idea method is free online at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt</a></div>
 <p class="tresv"><a href="https://github.com/inematds/ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">The full method</a><a href="https://github.com/inematds/ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">The 3 examples</a><a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">The project on GitHub</a></p>
 </div></section>

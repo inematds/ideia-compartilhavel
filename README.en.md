@@ -6,63 +6,69 @@
 
 ## What it is
 
-A free method for anyone with a product or a small business who wants customers to pull out their phones and show their friends how they received their purchase. Describe your business to a conversational AI like Claude or ChatGPT and get three ideas for adding a surprise to the handoff. Each idea includes a 10-second scene, a cost estimate, and a test with 10 customers. Just copy the prompt and fill in the blanks. There’s no promise of going viral. The test shows whether the scene works for your customers.
+A free method for anyone with a product or a small business who wants customers to pull out their phones and show their friends what they got. Describe your business to a conversational AI like Claude or ChatGPT, and it will give you three tricks where the product itself transforms on camera at a moment when the customer is already filming, such as during the birthday song or when opening a gift. Each trick must meet six criteria. The transformation is visible within seconds and requires no reading, the phone is already out, someone reacts, viewers ask “How did they do that?”, the person who posts is proud to share it, and the trick is original and built into the product. Notes, messages, and jokes don’t count. All you need to do is copy the prompt and fill in the blanks. There’s no guarantee it will go viral. Testing it with 10 customers shows whether the scene works.
 
 ## 📖 User guide
 
-Full guide (landing page and step-by-step instructions) **https://inematds.github.io/ideia-compartilhavel/guia/en/**
+The full guide, including the landing page and step-by-step instructions, is at **https://inematds.github.io/ideia-compartilhavel/guia/en/**
 
 ## The prompt to paste into your AI
 
-Replace only the text inside the brackets:
+Replace only the text in brackets.
 
 ```
-You’re a creative product strategist. I’ll describe a business. Suggest a new way to make customers want to film and share their experience.
+You’re a creative director. I want a product trick so surprising that people will film it and post it without me asking.
 
 Business and product: [what you sell, in 2 lines]
-Typical customer and buying occasion: [who buys and when]
-Approximate price and margin: [amounts]
-Constraints: [budget for the trick, health regulations, space, staffing]
-Where customers already share: [Instagram, TikTok, WhatsApp...]
+Typical customer and purchase occasion: [who buys it, what for, and when]
+Approximate price: [amount]
+Constraints: [budget, health regulations, space, staff]
 
-Use this method: keep the everyday product as it is + add a trick that turns handing it over into a reveal + keep the clip vertical and at most 10 seconds long + give customers a clear reason to film + reach people without ads.
+Example: A bakery sells a cake with a doll hidden under a cover. When you lift the cover, frosting falls around the doll like a skirt, turning her into a princess. It works because the product itself changes during the birthday song, when everyone is already filming and guests are there to react. The person who posts the video looks good for sharing it.
+
+Every idea must pass all 6 criteria. Drop any idea that misses even one:
+1. The product changes physically and visibly in 3 seconds or less. Viewers get it without sound or text. Notes, messages, labels, and jokes you have to read DO NOT count.
+2. It happens when people already have their phones out, like at a party, during a gift opening, when someone arrives, or when they try something for the first time.
+3. There’s a crowd or at least one person reacting, and the video captures the reaction.
+4. It makes viewers ask, “How did they do that?”
+5. It makes the person who posts look good for their taste, the party they threw, or the gift they picked.
+6. The trick is built into the product or its packaging, and it’s original. Avoid using characters or brands that belong to someone else.
 
 Give me 3 ideas. For each one:
-1. The trick in one sentence.
-2. The reveal, shot by shot, in 10 seconds.
-3. Why someone with no connection to the business would repost it.
-4. The cost of the trick per unit and how to test it with 10 customers in one week.
-5. What to count in the test: how many videos customers posted on their own.
-6. Risks: copyright, safety, hygiene, and customer expectations.
-7. A caption and hashtag the customer could use.
+1. Describe the trick in one sentence.
+2. Show the scene shot by shot for a vertical video of 10 seconds or less.
+3. List the 6 criteria, one per line, and explain how the idea meets each one.
+4. Explain how it works, what materials it needs, and how much it costs per unit.
+5. Explain how to test it with 10 customers in one week. Count how many videos they post without being asked.
+6. List the risks involving safety, hygiene, rights, and what could go wrong during the reveal.
 
-Rules: Don’t promise it will go viral or make up reach numbers. Say if the idea is already on the market. Prioritize the cheapest one to test.
+Judge the wow factor first. Drop any idea that doesn’t impress, then pick the cheapest one to test. Be honest. If an idea is just cute, say so and replace it. If it’s already on the market, say so. Don’t promise it will go viral or make up numbers about how many people it will reach.
 ```
 
 ## Contents
 
-- [`metodo.md`](metodo.md) covers the 5 elements, the 5-question test, the method’s limits, and the master prompt.
-- [`exemplos/`](exemplos/) contains `01-torta-princesa.md`, an analysis of a case circulating on social media, and `02-oficina.md` and `03-livraria.md`, two fictional businesses. GPT 6.3 Astra used the master prompt through a Codex subscription to write the ideas for the fictional businesses and estimate their costs.
-- [`guia/`](guia/) contains the guide in Portuguese, English, and Spanish.
+- [`metodo.md`](metodo.md) explains why the cake works, the six criteria, the wow-factor test, the method’s limits, and the master prompt.
+- [`exemplos/`](exemplos/) contains `01-torta-princesa.md` (an analysis of an example circulating on social media), `02-festa-infantil.md` (wings that open when the candle is blown out), and `03-presente-floricultura.md` (a black box that turns into a sunflower). The last two examples feature fictional businesses. GPT 6.3 Astra, an OpenAI model accessed through a Codex subscription, used the master prompt to write the ideas. The model estimated the costs and proposed the mechanisms.
+- [`guia/`](guia/) contains the guide page in Portuguese, English, and Spanish.
 
 ---
 
 ## Technical setup
 
-The method is entirely text and has no software or dependencies. You can use any conversational AI through its website or app, or through Claude Code or Codex. The guide is static HTML in `guia/` (PT), `guia/en/`, and `guia/es/`. GitHub Pages serves it from the root of the `main` branch using the workflow in `.github/workflows/pages.yml`.
+The method is text and requires no software installation or dependencies. To use it, open a conversational AI on the web, in an app, through Claude Code, or through Codex. The guide consists of static HTML in `guia/` (PT), `guia/en/`, and `guia/es/`. GitHub Pages publishes it from the root of the `main` branch using the workflow in `.github/workflows/pages.yml`.
 
 This project uses creative models exclusively through a Claude Code or Codex subscription. Each file in `exemplos/` identifies the model that wrote it.
 
-## The process, from start to finish
+## The process from start to finish
 
-1. 🧠 **Starting case.** Analyzed a bakery’s short princess doll cake video and summarized it in example 1. Done.
-2. 🧠 **Method.** Wrote `metodo.md` with the 5 elements, the 5-question test, and the master prompt. Done.
-3. 🤖 **Examples 2 and 3.** Ran the master prompt through the Codex subscription (`echo "<filled-in prompt>" | codex exec --skip-git-repo-check -`) for a fictional auto repair shop and bookstore. Done.
-4. 🧠 **Portuguese guide.** Built the guide with `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, generated banners and photos using Codex `image_gen` (`gerar-banner.sh`), and ran `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel` to verify it. Done.
-5. 🤖 **Independent review.** Ran `claude -p` with the template in `~/.claude/runbooks/revisor-independente.md` and recorded the score with `revisor-nota.py`. Done.
-6. 🤖 **English and Spanish.** Translated the guide with `novo-guia.py ideia-compartilhavel --idiomas` (using the central translator `inema-traduz`) and generated banners for each language (`gerar-banner.sh --lang en|es`). Done.
-7. ⚙️ **Publishing.** Push to `main`. GitHub Pages publishes automatically through the workflow. Done (2026-12-15).
-8. 🤖 **Demo videos.** Create one video per example with `/explicavideo` in inemaccbot, then add the videos to the guide’s video section in all three languages and to this README. Pending.
-9. 🧠 **Portal and social media.** Add a card to inema.club (`atualiza-portal`) and post to INEMA.VIBE on Telegram and to Instagram and TikTok once the videos are ready. Pending.
+1. 🧠 **Starting example**. Analyzed a short bakery video featuring the princess doll cake and summarized it in Example 1. Done.
+2. 🧠 **Method**. Wrote `metodo.md` with the six criteria, the wow-factor test, and the master prompt. Done (revised on December 16, 2026, because the first version accepted notes and jokes as reveals).
+3. 🤖 **Examples 2 and 3**. Ran the master prompt through Codex using the subscription (`codex exec --skip-git-repo-check - < pedido-preenchido.txt`) for a fictional children’s party venue and a fictional flower shop. The completed prompt appears at the top of each example. Done (December 16, 2026, replacing the repair shop and bookstore examples because their ideas were weak).
+4. 🧠 **PT guide**. The source text is in `~/projetos/output/ideia-compartilhavel-guia/corpo.pt.html`. Always edit the source when updating `guia/index.html`. Built the guide with `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, generated the banners and photos with Codex `image_gen` (`gerar-banner.sh`), and checked the result with `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel`. Done.
+5. 🤖 **Independent reviewer**. Ran `claude -p` with the model specified in `~/.claude/runbooks/revisor-independente.md` and recorded the score in `revisor-nota.py`. Done.
+6. 🤖 **EN and ES**. Ran `novo-guia.py ideia-compartilhavel --idiomas` using the central translator `inema-traduz`, made manual edits in `corpo.en/es.html` and saved them with `--guarda`, then generated banners for each language (`gerar-banner.sh --lang en|es`). Done.
+7. ⚙️ **Publishing**. Ran `git push` on `main`. GitHub Pages publishes automatically through the workflow. Done (December 15, 2026).
+8. 🤖 **Demo videos**. Make one per example using `/explicavideo` in inemaccbot. Add them to the video section of the guide in all three languages and to this README. Pending.
+9. 🧠 **Portal and social media**. After the videos, add a card to inema.club (`atualiza-portal`) and post on INEMA.VIBE on Telegram and on Instagram/TikTok. Pending.
 
-**Project resources** · Roadmap (this README, the guide, and `metodo.md`) · Playbook (the master prompt walks you through the method without any technical setup) · Kit (this repository)
+Project views · Roadmap (this README, the guide, and `metodo.md`) · Playbook (the master prompt provides the steps, and there’s no technical build to reproduce) · Kit (this repo).
