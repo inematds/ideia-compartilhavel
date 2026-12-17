@@ -38,6 +38,9 @@ Se no seu negócio o celular nunca está ligado (pagar no caixa, retirar uma pe�
 - **Segurança de alimento e do cliente:** truque com comida, fogo, fumaça, pressão ou objeto pequeno precisa passar por vigilância sanitária e por segurança (peças pequenas e crianças).
 - O caso da torta diz que a confeitaria "chega a gente nova sem gastar em anúncios", mas não traz números.
 
+## Travou na ideia?
+O [catálogo de mecanismos](mecanismos.md) lista 8 jeitos de um produto se transformar, diz em qual critério cada um costuma cair e traz um trecho para colar no fim do pedido abaixo.
+
 ## Prompt mestre (para qualquer IA de conversa pela assinatura)
 Cole e preencha os colchetes. Nenhuma API é necessária.
 

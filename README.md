@@ -48,6 +48,7 @@ Regras: o "uau" vem antes do custo; só depois de descartar o que não impressio
 ## Conteúdo
 
 - [`metodo.md`](metodo.md): por que o bolo funciona, os 6 critérios, o teste do "uau", os limites e o pedido mestre.
+- [`mecanismos.md`](mecanismos.md): catálogo com 8 jeitos de um produto se transformar, onde cada um costuma falhar nos 6 critérios e um trecho para a IA testar todos no seu produto.
 - [`exemplos/`](exemplos/): `01-torta-princesa.md` (leitura de um caso que circula nas redes), `02-festa-infantil.md` (as asas que se abrem no sopro da vela) e `03-presente-floricultura.md` (a caixa preta que vira girassol). Os dois últimos são negócios inventados; as ideias foram escritas pelo GPT 6.3 Astra, uma IA da OpenAI usada pela assinatura do Codex, a partir do pedido mestre; custos e mecanismos são estimativas do modelo.
 - [`guia/`](guia/): a página do guia em português, inglês e espanhol.
 
@@ -62,7 +63,7 @@ Escolha do modelo criativo: neste projeto, só pela assinatura (Claude Code ou C
 ## O processo, do início ao fim
 
 1. 🧠 **Caso de partida**: um vídeo curto de uma confeitaria (a torta da boneca-princesa) lido e resumido no exemplo 1. Feito.
-2. 🧠 **Método**: `metodo.md` com os 6 critérios, o teste do "uau" e o pedido mestre. Feito (revisto em 16/12/2026: a primeira versão aceitava bilhete e piada como revelação).
+2. 🧠 **Método**: `mecanismos.md` (catálogo de 8 mecanismos, 17/12/2026) e `metodo.md` com os 6 critérios, o teste do "uau" e o pedido mestre. Feito (revisto em 16/12/2026: a primeira versão aceitava bilhete e piada como revelação).
 3. 🤖 **Exemplos 2 e 3**: o pedido mestre rodado no Codex da assinatura (`codex exec --skip-git-repo-check - < pedido-preenchido.txt`) para um buffet de festa infantil e uma floricultura inventados; o pedido preenchido fica no topo de cada exemplo. Feito (16/12/2026; antes eram uma oficina e uma livraria, trocadas por ideias fracas).
 4. 🧠 **Guia PT**: o texto fica em `~/projetos/output/ideia-compartilhavel-guia/corpo.pt.html` (nunca editar só o `guia/index.html`), montado com `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, banners e fotos pelo Codex `image_gen` (`gerar-banner.sh`), conferência com `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel`. Feito.
 5. 🤖 **Revisor independente**: `claude -p` com o modelo de `~/.claude/runbooks/revisor-independente.md`; nota em `revisor-nota.py`. Feito.

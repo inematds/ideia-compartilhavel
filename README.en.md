@@ -48,6 +48,7 @@ Judge the wow factor first. Drop any idea that doesn’t impress, then pick the 
 ## Contents
 
 - [`metodo.md`](metodo.md) explains why the cake works, the six criteria, the wow-factor test, the method’s limits, and the master prompt.
+- [`mecanismos.md`](mecanismos.md) is a catalog (in Portuguese) of 8 ways a product can transform, where each one tends to fail the six criteria, and a snippet that makes the AI test all of them on your product.
 - [`exemplos/`](exemplos/) contains `01-torta-princesa.md` (an analysis of an example circulating on social media), `02-festa-infantil.md` (wings that open when the candle is blown out), and `03-presente-floricultura.md` (a black box that turns into a sunflower). The last two examples feature fictional businesses. GPT 6.3 Astra, an OpenAI model accessed through a Codex subscription, used the master prompt to write the ideas. The model estimated the costs and proposed the mechanisms.
 - [`guia/`](guia/) contains the guide page in Portuguese, English, and Spanish.
 

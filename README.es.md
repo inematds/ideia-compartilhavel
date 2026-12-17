@@ -48,6 +48,7 @@ Reglas: primero va el «guau». Descarta las ideas que no sorprendan y luego eli
 ## Contenido
 
 - [`metodo.md`](metodo.md) explica por qué funciona el pastel y reúne los 6 criterios, la prueba del «guau», los límites y la solicitud base.
+- [`mecanismos.md`](mecanismos.md) es un catálogo (en portugués) con 8 maneras de que un producto se transforme, dónde suele fallar cada una en los 6 criterios y un texto para que la IA las pruebe todas en tu producto.
 - [`exemplos/`](exemplos/) contiene `01-torta-princesa.md` (análisis de un caso que circula en redes), `02-festa-infantil.md` (las alas que se abren al soplar la vela) y `03-presente-floricultura.md` (la caja negra que se convierte en girasol). Los dos últimos corresponden a negocios ficticios. GPT 6.3 Astra, una IA de OpenAI que se usó mediante la suscripción de Codex, escribió las ideas a partir de la solicitud base. Los costos y los mecanismos son estimaciones del modelo.
 - [`guia/`](guia/) contiene la página de la guía en portugués, inglés y español.
 
