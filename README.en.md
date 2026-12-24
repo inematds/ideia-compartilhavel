@@ -52,6 +52,25 @@ Judge the wow factor first. Drop any idea that doesn’t impress, then pick the 
 - [`exemplos/`](exemplos/) contains `01-torta-princesa.md` (an analysis of an example circulating on social media), `02-festa-infantil.md` (wings that open when the candle is blown out), and `03-presente-floricultura.md` (a black box that turns into a sunflower). The last two examples feature fictional businesses. GPT 6.3 Astra, an OpenAI model accessed through a Codex subscription, used the master prompt to write the ideas. The model estimated the costs and proposed the mechanisms.
 - [`guia/`](guia/) contains the guide page in Portuguese, English, and Spanish.
 
+## What’s in the kit
+
+This kit helps you use a creative AI to find a trick that makes customers want to film your product and test the idea with 10 customers. Here’s what you get:
+
+**The essentials**
+
+- **[Master prompt (in Portuguese)](metodo.md)**: asks the AI for three tricks, each with a scene, an estimated cost, a test, and potential risks. You just fill in four lines about your business.
+- **[The 6 criteria (in Portuguese)](metodo.md)**: shows what makes a scene grab people’s attention and tells you to drop any idea that falls short on even one criterion.
+- **[Catalog of 8 mechanisms (in Portuguese)](mecanismos.md)**: lists eight ways your product can transform and shows where each mechanism can fail.
+- **[Extra prompt for when you’re stuck (in Portuguese)](mecanismos.md)**: has the AI consider how each of the eight mechanisms might work with your product before suggesting ideas. Paste it at the end of the master prompt.
+
+**What else is included**
+
+- **[Case study: The cake with a doll that turns into a princess (in Portuguese)](exemplos/01-torta-princesa.md)**: explains, criterion by criterion, why the scene grabs people’s attention and flags risks such as using a character someone else owns the rights to.
+- **[Kids’ birthday party example (in Portuguese)](exemplos/02-festa-infantil.md)**: shows the completed prompt for a fictional kids’ party venue and the AI’s three ideas, including wings that unfold when the child blows out the candle.
+- **[Flower shop example (in Portuguese)](exemplos/03-presente-floricultura.md)**: shows the completed prompt for a fictional flower shop and the AI’s three ideas, including a box that turns into a giant flower.
+- **[One-week test plan (in Portuguese)](exemplos/02-festa-infantil.md)**: uses the birthday party example to show the week’s schedule, a table for tracking results, and targets the AI suggests to help you decide whether the trick works.
+- **[Limits and precautions (in Portuguese)](mecanismos.md)**: covers copyright, food safety, child safety, and permission to show a drawing or photo.
+
 ---
 
 ## Technical setup

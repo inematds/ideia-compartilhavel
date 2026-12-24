@@ -52,6 +52,25 @@ Regras: o "uau" vem antes do custo; só depois de descartar o que não impressio
 - [`exemplos/`](exemplos/): `01-torta-princesa.md` (leitura de um caso que circula nas redes), `02-festa-infantil.md` (as asas que se abrem no sopro da vela) e `03-presente-floricultura.md` (a caixa preta que vira girassol). Os dois últimos são negócios inventados; as ideias foram escritas pelo GPT 6.3 Astra, uma IA da OpenAI usada pela assinatura do Codex, a partir do pedido mestre; custos e mecanismos são estimativas do modelo.
 - [`guia/`](guia/): a página do guia em português, inglês e espanhol.
 
+## O que vem no kit
+
+Este kit serve para você achar, com a ajuda de uma IA de conversa, um truque que dê ao cliente vontade de filmar o seu produto, e testar a ideia com 10 clientes. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Pedido mestre](metodo.md)**: pede à IA três ideias de truque, com cena, custo estimado, teste e riscos; você só preenche 4 linhas sobre o negócio.
+- **[Filtro dos 6 critérios](metodo.md)**: mostra o que uma cena precisa ter para impressionar e manda descartar a ideia que falha em qualquer ponto.
+- **[Catálogo de 8 mecanismos](mecanismos.md)**: lista 8 jeitos de um produto se transformar e mostra onde cada mecanismo pode falhar.
+- **[Trecho extra para quando a ideia travar](mecanismos.md)**: faz a IA passar o seu produto pelos 8 mecanismos antes de propor ideias; você cola no fim do pedido mestre.
+
+**O que vem junto**
+
+- **[Caso comentado: a torta que vira princesa](exemplos/01-torta-princesa.md)**: explica, critério por critério, por que a cena chama atenção e aponta os riscos, como usar personagem com dono.
+- **[Exemplo de festa infantil](exemplos/02-festa-infantil.md)**: mostra o pedido preenchido para um buffet inventado e as três ideias da IA, como as asas que se abrem no sopro da vela.
+- **[Exemplo de floricultura](exemplos/03-presente-floricultura.md)**: mostra o pedido preenchido para uma loja inventada e as três ideias da IA, como a caixa que vira uma flor gigante.
+- **[Plano de teste de 7 dias](exemplos/02-festa-infantil.md)**: traz, no exemplo da festa, a agenda da semana, o quadro para anotar resultados e metas sugeridas pela IA para decidir.
+- **[Limites e cuidados](mecanismos.md)**: avisa sobre direitos autorais, higiene de alimentos, segurança de crianças e autorização para mostrar desenho ou foto.
+
 ---
 
 ## Instalação técnica

@@ -52,6 +52,25 @@ Reglas: primero va el «guau». Descarta las ideas que no sorprendan y luego eli
 - [`exemplos/`](exemplos/) contiene `01-torta-princesa.md` (análisis de un caso que circula en redes), `02-festa-infantil.md` (las alas que se abren al soplar la vela) y `03-presente-floricultura.md` (la caja negra que se convierte en girasol). Los dos últimos corresponden a negocios ficticios. GPT 6.3 Astra, una IA de OpenAI que se usó mediante la suscripción de Codex, escribió las ideas a partir de la solicitud base. Los costos y los mecanismos son estimaciones del modelo.
 - [`guia/`](guia/) contiene la página de la guía en portugués, inglés y español.
 
+## Qué incluye el kit
+
+Este kit te ayuda a encontrar, con una IA creativa, un truco que le dé al cliente ganas de grabar tu producto y a probar la idea con 10 clientes. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Instrucción maestra (en portugués)](metodo.md)**: le pide a la IA tres ideas de trucos, cada una con una escena, un costo estimado, una prueba y sus riesgos. Tú solo completas 4 líneas sobre tu negocio.
+- **[Filtro de los 6 criterios (en portugués)](metodo.md)**: muestra qué necesita una escena para impresionar e indica que se descarte cualquier idea que no cumpla alguno de los criterios.
+- **[Catálogo de 8 mecanismos (en portugués)](mecanismos.md)**: enumera 8 formas en que un producto puede transformarse y muestra dónde puede fallar cada mecanismo.
+- **[Texto extra para cuando te estanques (en portugués)](mecanismos.md)**: hace que la IA revise cómo se podría aplicar cada uno de los 8 mecanismos a tu producto antes de proponer ideas. Lo pegas al final de la instrucción maestra.
+
+**Qué más incluye**
+
+- **[Caso comentado: el pastel de la muñeca que se convierte en princesa (en portugués)](exemplos/01-torta-princesa.md)**: explica, criterio por criterio, por qué la escena llama la atención y señala riesgos como el uso de un personaje protegido por derechos de autor.
+- **[Ejemplo de una fiesta infantil (en portugués)](exemplos/02-festa-infantil.md)**: muestra la instrucción completada para un negocio ficticio de fiestas infantiles y las tres ideas de la IA, como las alas que se abren al soplar la vela.
+- **[Ejemplo de una florería (en portugués)](exemplos/03-presente-floricultura.md)**: muestra la instrucción completada para una florería ficticia y las tres ideas de la IA, como la caja que se transforma en una flor gigante.
+- **[Plan de prueba de 7 días (en portugués)](exemplos/02-festa-infantil.md)**: incluye, en el ejemplo de la fiesta, el calendario de la semana, una tabla para anotar los resultados y las metas que sugiere la IA para ayudarte a decidir.
+- **[Límites y precauciones (en portugués)](mecanismos.md)**: señala las precauciones relacionadas con los derechos de autor, la higiene de los alimentos, la seguridad de los niños y los permisos para mostrar un dibujo o una foto.
+
 ---
 
 ## Instalación técnica
