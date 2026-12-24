@@ -2,6 +2,26 @@
  "versao": 1,
  "videos": [
   {
+   "id": "Ul0agH65lac",
+   "titulo": "A caixa que vira girassol: e se a caixa fosse o espetáculo? #shorts",
+   "data": "2026-12-18",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
+   "id": "CfXKxBWrrFY",
+   "titulo": "Asas no parabéns: a cena que a sua festa pode ter #shorts",
+   "data": "2026-12-18",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
    "id": "WlKhTk7Hybk",
    "tipo": "explicativo",
    "formato": "16:9",
@@ -9,6 +29,16 @@
    "titulo": "Ninguém filma a sua entrega? Ideia compartilhável",
    "data": "2026-12-17",
    "canal": "",
+   "fonte": "manual"
+  },
+  {
+   "id": "5qNbxyDLvPk",
+   "titulo": "A torta que o cliente filma #shorts",
+   "data": "2026-12-17",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
    "fonte": "manual"
   }
  ]
