@@ -12,6 +12,8 @@ Um método gratuito para quem tem um produto ou um negócio pequeno e quer que o
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/ideia-compartilhavel/guia/**
 
+**🎬 Vídeo:** [a torta que o cliente filma](https://www.youtube.com/watch?v=5qNbxyDLvPk) · [asas no parabéns](https://www.youtube.com/watch?v=CfXKxBWrrFY) · [a caixa que vira girassol](https://www.youtube.com/watch?v=Ul0agH65lac) (ilustrações e custos estimados por IA; nada foi montado)
+
 ## O pedido para colar na sua IA
 
 Troque só o que está entre colchetes:
@@ -88,7 +90,7 @@ Escolha do modelo criativo: neste projeto, só pela assinatura (Claude Code ou C
 5. 🤖 **Revisor independente**: `claude -p` com o modelo de `~/.claude/runbooks/revisor-independente.md`; nota em `revisor-nota.py`. Feito.
 6. 🤖 **EN e ES**: `novo-guia.py ideia-compartilhavel --idiomas` (tradutor central `inema-traduz`), correção à mão em `corpo.en/es.html` seguida de `--guarda`, e banners por idioma (`gerar-banner.sh --lang en|es`). Feito.
 7. ⚙️ **Publicação**: `git push` na `main`; o GitHub Pages publica sozinho pelo workflow. Feito (15/12/2026).
-8. 🤖 **Vídeos de demonstração**: um por exemplo, pelo `/explicavideo` no inemaccbot; entram na seção de vídeo do guia (3 idiomas) e aqui no README. Pendente.
-9. 🧠 **Portal e redes**: card no inema.club (`atualiza-portal`), Telegram INEMA.VIBE e Instagram/TikTok, depois dos vídeos. Pendente.
+8. 🤖 **Vídeos de demonstração**: um por exemplo, com as fases do `/explicavideo`, publicados no lives8 pela fila do x3 e ligados ao guia com `python3 ~/projetos/guia-videos/guia_videos.py vincular <url> ideia-compartilhavel --tipo short` e depois `rodar --repos ideia-compartilhavel`. Feito (24/12/2026).
+9. 🧠 **Portal e redes**: card e vídeos no inema.club (`atualiza-portal`), tópico no Telegram INEMA.VIBE (`postar-telegram`) e Instagram/TikTok inema.tds (`~/projetos/metricool-inematds/publicar.sh`). Feito (24/12/2026).
 
 Visões: Roadmap (este README, o guia e `metodo.md`) · Playbook (não há construção técnica a repetir; o pedido mestre é o passo a passo) · Kit (este repo).

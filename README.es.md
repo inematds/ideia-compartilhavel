@@ -12,6 +12,8 @@ Un método gratuito para ti si tienes un producto o un negocio pequeño y quiere
 
 Guía completa (página de presentación y paso a paso) en **https://inematds.github.io/ideia-compartilhavel/guia/es/**
 
+**🎬 Video:** [el pastel que el cliente graba](https://www.youtube.com/watch?v=5qNbxyDLvPk) · [alas durante el cumpleaños feliz](https://www.youtube.com/watch?v=CfXKxBWrrFY) · [la caja que se convierte en girasol](https://www.youtube.com/watch?v=Ul0agH65lac) (en portugués; ilustraciones y costos estimados por IA, no se construyó nada)
+
 ## La solicitud para pegar en tu IA
 
 Cambia solo lo que está entre corchetes.
@@ -88,7 +90,7 @@ En este proyecto, el modelo creativo se usa exclusivamente mediante la suscripci
 5. 🤖 **Revisor independiente**. Se usó `claude -p` con el modelo indicado en `~/.claude/runbooks/revisor-independente.md`. La calificación se registró con `revisor-nota.py`. Listo.
 6. 🤖 **EN y ES**. Se usó `novo-guia.py ideia-compartilhavel --idiomas` con el traductor central `inema-traduz`, se corrigió `corpo.en/es.html` a mano y luego se ejecutó `--guarda`. Se generaron los banners para cada idioma (`gerar-banner.sh --lang en|es`). Listo.
 7. ⚙️ **Publicación**. Se ejecutó `git push` en `main`. GitHub Pages publica automáticamente mediante el workflow. Listo (15/12/2026).
-8. 🤖 **Videos de demostración**. Se hará uno por ejemplo con `/explicavideo` en inemaccbot. Los videos se agregarán a la sección de videos de la guía (en los 3 idiomas) y a este README. Pendiente.
-9. 🧠 **Portal y redes**. Después de los videos, se agregará una tarjeta en inema.club (`atualiza-portal`) y se publicará en Telegram INEMA.VIBE e Instagram/TikTok. Pendiente.
+8. 🤖 **Videos de demostración**. Uno por ejemplo, con las fases de `/explicavideo`, publicados en YouTube (lives8) por la cola del x3 y vinculados a la guía con `python3 ~/projetos/guia-videos/guia_videos.py vincular <url> ideia-compartilhavel --tipo short` y después `rodar --repos ideia-compartilhavel`. Listo (24/12/2026).
+9. 🧠 **Portal y redes**. Tarjeta y videos en inema.club (`atualiza-portal`), tema en Telegram INEMA.VIBE (`postar-telegram`) e Instagram/TikTok inema.tds (`~/projetos/metricool-inematds/publicar.sh`). Listo (24/12/2026).
 
 Las tres perspectivas son el Roadmap (este README, la guía y `metodo.md`), el Playbook (la solicitud base sirve de paso a paso, ya que el método consiste en texto) y el Kit (este repositorio).

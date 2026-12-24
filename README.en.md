@@ -12,6 +12,8 @@ A free method for anyone with a product or a small business who wants customers 
 
 The full guide, including the landing page and step-by-step instructions, is at **https://inematds.github.io/ideia-compartilhavel/guia/en/**
 
+**🎬 Video:** [the cake customers film](https://www.youtube.com/watch?v=5qNbxyDLvPk) · [wings during the birthday song](https://www.youtube.com/watch?v=CfXKxBWrrFY) · [the box that turns into a sunflower](https://www.youtube.com/watch?v=Ul0agH65lac) (in Portuguese; AI illustrations and cost estimates, nothing was built)
+
 ## The prompt to paste into your AI
 
 Replace only the text in brackets.
@@ -88,7 +90,7 @@ This project uses creative models exclusively through a Claude Code or Codex sub
 5. 🤖 **Independent reviewer**. Ran `claude -p` with the model specified in `~/.claude/runbooks/revisor-independente.md` and recorded the score in `revisor-nota.py`. Done.
 6. 🤖 **EN and ES**. Ran `novo-guia.py ideia-compartilhavel --idiomas` using the central translator `inema-traduz`, made manual edits in `corpo.en/es.html` and saved them with `--guarda`, then generated banners for each language (`gerar-banner.sh --lang en|es`). Done.
 7. ⚙️ **Publishing**. Ran `git push` on `main`. GitHub Pages publishes automatically through the workflow. Done (December 15, 2026).
-8. 🤖 **Demo videos**. Make one per example using `/explicavideo` in inemaccbot. Add them to the video section of the guide in all three languages and to this README. Pending.
-9. 🧠 **Portal and social media**. After the videos, add a card to inema.club (`atualiza-portal`) and post on INEMA.VIBE on Telegram and on Instagram/TikTok. Pending.
+8. 🤖 **Demo videos**. One per example, made with the `/explicavideo` steps, published on YouTube (lives8) through the x3 queue and linked to the guide with `python3 ~/projetos/guia-videos/guia_videos.py vincular <url> ideia-compartilhavel --tipo short`, then `rodar --repos ideia-compartilhavel`. Done (12/24/2026).
+9. 🧠 **Portal and social media**. Card and videos on inema.club (`atualiza-portal`), a topic on INEMA.VIBE on Telegram (`postar-telegram`), and posts on Instagram/TikTok inema.tds (`~/projetos/metricool-inematds/publicar.sh`). Done (12/24/2026).
 
 Project views · Roadmap (this README, the guide, and `metodo.md`) · Playbook (the master prompt provides the steps, and there’s no technical build to reproduce) · Kit (this repo).
