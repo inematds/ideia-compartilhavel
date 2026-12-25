@@ -54,6 +54,13 @@ Judge the wow factor first. Drop any idea that doesn’t impress, then pick the 
 - [`exemplos/`](exemplos/) contains `01-torta-princesa.md` (an analysis of an example circulating on social media), `02-festa-infantil.md` (wings that open when the candle is blown out), and `03-presente-floricultura.md` (a black box that turns into a sunflower). The last two examples feature fictional businesses. GPT 6.3 Astra, an OpenAI model accessed through a Codex subscription, used the master prompt to write the ideas. The model estimated the costs and proposed the mechanisms.
 - [`guia/`](guia/) contains the guide page in Portuguese, English, and Spanish.
 
+## How much it costs
+
+The guide and the kit are free. You use a creative AI with your existing monthly subscription or the free plan (not tested), with no API. Separately, you pay for the materials for the trick: in a fictional example from December 16, 2026, the AI estimated R$9.50 per gift. Get a quote in your area.
+
+- **🧠 AI:** Reads the prompt you pasted and suggests three tricks, with the scene, estimated cost, test, and risks. Uses your plan's limit.
+- **⚙️ Software, no AI:** Nothing to install. The kit is just text: you read the method, the catalog, and the examples in your browser, without using any AI.
+
 ## What’s in the kit
 
 This kit helps you use a creative AI to find a trick that makes customers want to film your product and test the idea with 10 customers. Here’s what you get:

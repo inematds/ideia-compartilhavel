@@ -54,6 +54,13 @@ Regras: o "uau" vem antes do custo; só depois de descartar o que não impressio
 - [`exemplos/`](exemplos/): `01-torta-princesa.md` (leitura de um caso que circula nas redes), `02-festa-infantil.md` (as asas que se abrem no sopro da vela) e `03-presente-floricultura.md` (a caixa preta que vira girassol). Os dois últimos são negócios inventados; as ideias foram escritas pelo GPT 6.3 Astra, uma IA da OpenAI usada pela assinatura do Codex, a partir do pedido mestre; custos e mecanismos são estimativas do modelo.
 - [`guia/`](guia/): a página do guia em português, inglês e espanhol.
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Você usa uma IA de conversa, na assinatura que já tem ou no plano grátis (não testado), sem API. À parte, paga o material do truque: num exemplo inventado de 16/12/2026, a IA estimou R$ 9,50 por presente. Faça sua cotação.
+
+- **🧠 IA:** Lê o pedido que você colou e propõe três truques, com cena, custo estimado, teste e riscos. Gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Nada para instalar. O kit é só texto: você lê o método, o catálogo e os exemplos no navegador, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para você achar, com a ajuda de uma IA de conversa, um truque que dê ao cliente vontade de filmar o seu produto, e testar a ideia com 10 clientes. Para isso, você recebe:

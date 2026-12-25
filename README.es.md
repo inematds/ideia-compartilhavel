@@ -54,6 +54,13 @@ Reglas: primero va el «guau». Descarta las ideas que no sorprendan y luego eli
 - [`exemplos/`](exemplos/) contiene `01-torta-princesa.md` (análisis de un caso que circula en redes), `02-festa-infantil.md` (las alas que se abren al soplar la vela) y `03-presente-floricultura.md` (la caja negra que se convierte en girasol). Los dos últimos corresponden a negocios ficticios. GPT 6.3 Astra, una IA de OpenAI que se usó mediante la suscripción de Codex, escribió las ideas a partir de la solicitud base. Los costos y los mecanismos son estimaciones del modelo.
 - [`guia/`](guia/) contiene la página de la guía en portugués, inglés y español.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Usas una IA creativa, con la suscripción que ya pagas o con el plan gratuito (no probado), sin API. Aparte, pagas el material del truco: en un ejemplo ficticio del 16/12/2026, la IA calculó R$ 9,50 por regalo. Averigua cuánto cuesta en tu ciudad.
+
+- **🧠 IA:** Lee la instrucción que pegaste y te propone tres trucos, con escena, costo estimado, prueba y riesgos. Consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** Nada que instalar. El kit es solo texto: lees el método, el catálogo y los ejemplos en el navegador, sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a encontrar, con una IA creativa, un truco que le dé al cliente ganas de grabar tu producto y a probar la idea con 10 clientes. Para eso, recibes lo siguiente:
